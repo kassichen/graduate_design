@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Large data files
+*.h5
+*.hdf5
+*.h5ad
+*.parquet
+*.arrow
+raw_data/
+!raw_data/*.md
+!raw_data/*.txt
+archs4_download/
+
+# Model files
+*.ckpt
+*.safetensors
+*.bin
+*.pth
+*.pt
+
+# Logs
+*.log
+
+# Papers
+文献/**/*.pdf
+!文献/**/.*
+文献/models/
+
+# Other large files
+causal_foundation_model_total/

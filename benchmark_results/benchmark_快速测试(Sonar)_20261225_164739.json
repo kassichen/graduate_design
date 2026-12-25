@@ -1,0 +1,39 @@
+{
+  "sonar": {
+    "n_samples": 768,
+    "n_features": 8,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7532,
+      "time": 0.145
+    },
+    "Logistic Reg": {
+      "score": 0.7446,
+      "time": 0.003
+    },
+    "XGBoost": {
+      "score": 0.7532,
+      "time": 0.146
+    },
+    "LightGBM": {
+      "score": 0.7489,
+      "time": 0.118
+    },
+    "CatBoost": {
+      "score": 0.7576,
+      "time": 0.369
+    },
+    "TabPFN v2": {
+      "score": 0.7489,
+      "time": 0.538
+    },
+    "TabICL v2": {
+      "score": 0.7403,
+      "time": 0.352
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 0.0
+    }
+  }
+}
