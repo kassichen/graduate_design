@@ -8,8 +8,9 @@
 
 数据集:
   Phase 1: 标准 18 个基准 (OpenML-CC18 精选子集)
-  Phase 2: 高维数据集 (Arcene 10000维, Madelon 500维, Isolet 617维)
-  Phase 3: 大规模数据集 (大样本)
+  Phase 2: 高维数据集 (Arcene 10000维, Madelon 500维, Gisette 5000维)
+  Phase 3: 大规模数据集 (MiniBooNE, Higgs, Guillermo 等)
+  Phase 4: TabZilla 最难 20 个数据集 (OpenML Study 379)
 
 评估指标: Accuracy (分类), R2 (回归), 运行时间
 
@@ -17,6 +18,7 @@
   python benchmark_all.py --phase 1    # 标准18个
   python benchmark_all.py --phase 2    # 高维
   python benchmark_all.py --phase 3    # 大规模
+  python benchmark_all.py --phase 4    # TabZilla最难20个
   python benchmark_all.py --all        # 全部
   python benchmark_all.py --test       # 快速测试
 ======================================================================
@@ -31,47 +33,75 @@ warnings.filterwarnings('ignore')
 OUTPUT_DIR = r'D:\graduation_project\benchmark_results'
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+# HuggingFace 镜像 (TabDPT/TabPFN 权重下载)
+os.environ.setdefault('HF_ENDPOINT', 'https://hf-mirror.com')
+
 
 # ========== 数据集定义 ==========
 
 # Phase 1: 标准 18 个精选基准 (从 OpenML-CC18 中选取, 覆盖不同维度/样本/类数)
 # 格式: data_id: (名称, 任务类型)
 STANDARD_BENCHMARKS = {
-    3:   ('kr-vs-kp',       'class'),   # 3196×37, 二分类(国际象棋)
-    6:   ('letter',          'class'),   # 20000×17, 26类(字母识别)
-    12:  ('mfeat-factors',   'class'),   # 2000×217, 10类
-    14:  ('mfeat-pixel',     'class'),   # 2000×241, 10类
-    16:  ('mfeat-zernike',   'class'),   # 2000×48, 10类
-    23:  ('cmc',             'class'),   # 1473×10, 3类(避孕方法)
-    28:  ('optdigits',       'class'),   # 5620×65, 10类(手写数字)
-    30:  ('page-blocks',     'class'),   # 5473×11, 5类(页面布局)
-    32:  ('pendigits',       'class'),   # 10992×17, 10类(手写数字)
-    36:  ('segment',         'class'),   # 2310×20, 7类(图像分割)
-    37:  ('sonar',           'class'),   # 208×61, 二分类(声纳)
-    38:  ('splice',          'class'),   # 3190×61, 3类(DNA剪接)
-    44:  ('spambase',        'class'),   # 4601×58, 二分类(垃圾邮件)
-    54:  ('vehicle',         'class'),   # 846×19, 4类(车型)
-    60:  ('waveform',        'class'),   # 5000×41, 3类(波形)
-    151: ('electricity',     'class'),   # 45312×9, 二分类(电力市场)
-    182: ('satimage',        'class'),   # 6435×37, 6类(卫星图像)
-    300: ('isolet',          'class'),   # 7797×617, 26类(字母识别)
+    3:    ('kr-vs-kp',       'class'),   # 3196×36, 二分类(国际象棋)
+    6:    ('letter',          'class'),  # 20000×16, 26类(字母识别)
+    12:   ('mfeat-factors',   'class'),  # 2000×216, 10类
+    20:   ('mfeat-pixel',     'class'),  # 2000×240, 10类
+    22:   ('mfeat-zernike',   'class'),  # 2000×47, 10类
+    23:   ('cmc',             'class'),  # 1473×9, 3类(避孕方法)
+    28:   ('optdigits',       'class'),  # 5620×64, 10类(手写数字)
+    30:   ('page-blocks',     'class'),  # 5473×10, 5类(页面布局)
+    32:   ('pendigits',       'class'),  # 10992×16, 10类(手写数字)
+    36:   ('segment',         'class'),  # 2310×19, 7类(图像分割)
+    40:   ('sonar',           'class'),  # 208×60, 二分类(声纳)
+    44:   ('spambase',        'class'),  # 4601×57, 二分类(垃圾邮件)
+    46:   ('splice',          'class'),  # 3190×60, 3类(DNA剪接)
+    54:   ('vehicle',         'class'),  # 846×18, 4类(车型)
+    60:   ('waveform-5000',   'class'),  # 5000×40, 3类(波形)
+    151:  ('electricity',     'class'),  # 45312×8, 二分类(电力市场)
+    182:  ('satimage',        'class'),  # 6430×36, 6类(卫星图像)
+    300:  ('isolet',          'class'),  # 7797×617, 26类(字母识别)
 }
 
 # Phase 2: 高维数据集 (核心实验)
 HIGH_DIMENSIONAL = {
-    1458: ('Arcene',     'class'),   # 200×10000, 质谱癌症
-    1485: ('Madelon',    'class'),   # 2600×500,  含噪声高维
-    1502: ('isolet',     'class'),   # 7797×617,  字母识别
-    1463: ('Gisette',    'class'),   # 7000×5000, 数字识别
+    1458:  ('Arcene',     'class'),   # 200×10000, 质谱癌症
+    1485:  ('Madelon',    'class'),   # 2600×500,  含噪声高维
+    300:   ('isolet',     'class'),   # 7797×617,  字母识别
+    41026: ('Gisette',    'class'),   # 7000×5000, 数字识别
 }
 
 # Phase 3: 大规模数据集 (大样本)
 LARGE_SCALE = {
-    151:  ('electricity', 'class'),  # 45312×9
-    6:    ('letter',      'class'),  # 20000×17
-    42803: ('MiniBooNE',  'class'),  # 130064×50 (粒子识别)
-    42805: ('walking',    'class'),  # 149032×4  (走路活动)
-    42809: ('Guillermo',  'class'),  # 20000×4296 (基因数据)
+    151:   ('electricity', 'class'),  # 45312×8
+    6:     ('letter',      'class'),  # 20000×16
+    41150: ('MiniBooNE',   'class'),  # 130064×50 (粒子识别)
+    4532:  ('higgs',       'class'),  # 98050×28  (希格斯玻色子)
+    41159: ('guillermo',   'class'),  # 20000×4296 (基因数据)
+}
+
+# Phase 4: TabZilla 最难 20 个数据集 (OpenML Study 379, 从36个 hardest 中精选)
+# 覆盖: 高维、类别极多、强噪声、小样本、不规则分布等挑战
+HARDEST_20 = {
+    7:     ('audiology',        'class'),  # 226×70,  24类
+    10:    ('lymph',            'class'),  # 148×19,  4类
+    25:    ('colic',            'class'),  # 368×27,  2类
+    29:    ('credit-approval',  'class'),  # 690×16,  2类
+    31:    ('credit-g',         'class'),  # 1000×21, 2类
+    46:    ('splice',           'class'),  # 3190×60, 3类
+    470:   ('profb',            'class'),  # 672×10,  2类
+    846:   ('elevators',        'class'),  # 16599×19, 2类
+    934:   ('socmob',           'class'),  # 1156×6,  2类
+    1043:  ('ada_agnostic',     'class'),  # 4562×49, 2类
+    1067:  ('kc1',              'class'),  # 2109×22, 2类
+    4134:  ('Bioresponse',      'class'),  # 3751×1777, 2类(高维)
+    1489:  ('phoneme',          'class'),  # 5404×6,  2类
+    1493:  ('one-hundred-plants-texture', 'class'),  # 1599×65, 100类
+    1494:  ('qsar-biodeg',      'class'),  # 1055×42, 2类
+    1486:  ('nomao',            'class'),  # 34465×119, 2类
+    1468:  ('cnae-9',           'class'),  # 1080×857, 9类(高维)
+    4538:  ('GesturePhaseSegmentationProcessed', 'class'),  # 9873×33, 5类
+    40536: ('SpeedDating',      'class'),  # 8378×121, 2类
+    41143: ('jasmine',          'class'),  # 2984×145, 2类
 }
 
 
@@ -88,18 +118,18 @@ def get_model_factories(regression=False):
     tag = 'reg' if regression else 'clf'
     
     factories['Random Forest'] = (
-        RandomForestRegressor(n_estimators=100, random_state=42, n_jobs=-1) if regression
-        else RandomForestClassifier(n_estimators=100, random_state=42, n_jobs=-1)
+        (lambda: RandomForestRegressor(n_estimators=100, random_state=42, n_jobs=-1)) if regression
+        else (lambda: RandomForestClassifier(n_estimators=100, random_state=42, n_jobs=-1))
     )
     factories['Logistic Reg'] = (
-        LogisticRegression(max_iter=5000, random_state=42) if not regression else None
+        (lambda: LogisticRegression(max_iter=5000, random_state=42)) if not regression else None
     )
     
     try:
         import xgboost as xgb
         factories['XGBoost'] = (
-            xgb.XGBRegressor(n_estimators=100, verbosity=0, random_state=42, n_jobs=-1) if regression
-            else xgb.XGBClassifier(n_estimators=100, verbosity=0, random_state=42, n_jobs=-1)
+            (lambda: xgb.XGBRegressor(n_estimators=100, verbosity=0, random_state=42, n_jobs=-1)) if regression
+            else (lambda: xgb.XGBClassifier(n_estimators=100, verbosity=0, random_state=42, n_jobs=-1))
         )
     except:
         pass
@@ -107,8 +137,8 @@ def get_model_factories(regression=False):
     try:
         import lightgbm as lgb
         factories['LightGBM'] = (
-            lgb.LGBMRegressor(n_estimators=100, verbose=-1, random_state=42, n_jobs=-1) if regression
-            else lgb.LGBMClassifier(n_estimators=100, verbose=-1, random_state=42, n_jobs=-1)
+            (lambda: lgb.LGBMRegressor(n_estimators=100, verbose=-1, random_state=42, n_jobs=-1)) if regression
+            else (lambda: lgb.LGBMClassifier(n_estimators=100, verbose=-1, random_state=42, n_jobs=-1))
         )
     except:
         pass
@@ -116,8 +146,8 @@ def get_model_factories(regression=False):
     try:
         import catboost as cb
         factories['CatBoost'] = (
-            cb.CatBoostRegressor(n_estimators=100, verbose=0, random_state=42) if regression
-            else cb.CatBoostClassifier(n_estimators=100, verbose=0, random_state=42)
+            (lambda: cb.CatBoostRegressor(n_estimators=100, verbose=0, random_state=42)) if regression
+            else (lambda: cb.CatBoostClassifier(n_estimators=100, verbose=0, random_state=42))
         )
     except:
         pass
@@ -153,9 +183,9 @@ def get_model_factories(regression=False):
     try:
         from tabdpt import TabDPTClassifier, TabDPTRegressor
         if regression:
-            factories['TabDPT'] = lambda: TabDPTRegressor(random_state=42)
+            factories['TabDPT'] = lambda: TabDPTRegressor(compile=False, use_flash=False, verbose=False)
         else:
-            factories['TabDPT'] = lambda: TabDPTClassifier(random_state=42)
+            factories['TabDPT'] = lambda: TabDPTClassifier(compile=False, use_flash=False, verbose=False)
     except:
         pass
     
@@ -168,18 +198,52 @@ def load_data(data_id):
     """从 OpenML 加载数据集, 返回 (X, y) numpy 数组"""
     from sklearn.datasets import fetch_openml
     from sklearn.preprocessing import LabelEncoder
+
+    # 本地 npz 缓存 (用于稀疏 ARFF 等慢加载数据集)
+    npz_cache = os.path.join(OUTPUT_DIR, '..', 'raw_data', f'dataset_{data_id}.npz')
+    npz_cache = os.path.normpath(npz_cache)
+    if os.path.exists(npz_cache):
+        d = np.load(npz_cache)
+        return d['X'].astype(np.float64), d['y'].astype(np.int32)
     
-    X, y = fetch_openml(data_id=data_id, return_X_y=True, as_frame=False)
+    # 用 as_frame=True 来保持数据类型信息; 稀疏 ARFF 需回退到 as_frame=False
+    try:
+        X, y = fetch_openml(data_id=data_id, return_X_y=True, as_frame=True)
+    except ValueError as e:
+        if 'Sparse ARFF' in str(e):
+            X, y = fetch_openml(data_id=data_id, return_X_y=True, as_frame=False)
+            if hasattr(X, 'toarray'):
+                X = X.toarray()
+            X = np.asarray(X, dtype=np.float64)
+            if hasattr(y, 'dtype') and y.dtype.kind in ('O', 'U', 'S'):
+                y = LabelEncoder().fit_transform(y.astype(str))
+            y = np.asarray(y, dtype=np.int32)
+            return np.nan_to_num(X, nan=0.0, posinf=0.0, neginf=0.0), y
+        raise
     
     # 处理标签
-    if y.dtype.kind in ('O', 'U', 'S'):
+    if hasattr(y, 'dtype') and y.dtype.kind in ('O', 'U', 'S'):
         y = LabelEncoder().fit_transform(y.astype(str))
-    y = np.asarray(y, dtype=np.int32 if y.dtype.kind in ('i', 'u') else np.int32)
+    y = np.asarray(y, dtype=np.int32)
+    
+    # 处理特征: 只保留数值列, 类别列用 LabelEncoder 编码
+    if hasattr(X, 'select_dtypes'):
+        num_cols = X.select_dtypes(include=[np.number]).columns
+        cat_cols = X.select_dtypes(include=['object', 'category']).columns
+        
+        if len(num_cols) == 0 and len(cat_cols) > 0:
+            # 全类别特征: 全部编码
+            X_encoded = X.apply(LabelEncoder().fit_transform)
+            X = X_encoded.values.astype(np.float64)
+        elif len(cat_cols) > 0:
+            # 混合: 只保留数值列
+            X = X[num_cols].values.astype(np.float64)
+        else:
+            X = X.values.astype(np.float64)
+    else:
+        X = np.asarray(X, dtype=np.float64)
     
     # 处理缺失值
-    if hasattr(X, 'todense'):
-        X = X.todense()
-    X = np.asarray(X, dtype=np.float64)
     X = np.nan_to_num(X, nan=0.0, posinf=0.0, neginf=0.0)
     
     return X, y
@@ -283,6 +347,8 @@ def run_phase(datasets, phase_name):
                 is_base = any(b in mname for b in ['TabPFN', 'TabICL', 'TabDPT', 'TabPFN-Wide'])
                 score, elapsed, err = evaluate_model(factory, X_train, y_train, X_test, y_test, mname, is_base)
                 ds_res[mname] = {'score': round(float(score), 4), 'time': round(elapsed, 3)}
+                if err:
+                    ds_res[mname]['error'] = err
                 
                 if err:
                     print(f"     {mname:<18} ❌ {err}")
@@ -377,7 +443,7 @@ def generate_report(results, phase_name):
 # ========== 主入口 ==========
 def main():
     parser = argparse.ArgumentParser(description='表格基础模型综合基准测试')
-    parser.add_argument('--phase', type=int, choices=[1, 2, 3], default=1)
+    parser.add_argument('--phase', type=int, choices=[1, 2, 3, 4], default=1)
     parser.add_argument('--all', action='store_true', help='运行所有阶段')
     parser.add_argument('--test', action='store_true', help='快速测试')
     args = parser.parse_args()
@@ -390,13 +456,14 @@ def main():
     phases = []
     if args.test:
         # 快速测试: 每个阶段只跑1个
-        test_data = {37: ('sonar', 'class')}
+        test_data = {40: ('sonar', 'class')}
         phases = [(test_data, '快速测试(Sonar)')]
     elif args.all:
         phases = [
             (STANDARD_BENCHMARKS, 'Phase1_标准18个基准'),
             (HIGH_DIMENSIONAL,    'Phase2_高维数据集'),
             (LARGE_SCALE,         'Phase3_大规模数据集'),
+            (HARDEST_20,          'Phase4_TabZilla最难20个'),
         ]
     elif args.phase == 1:
         phases = [(STANDARD_BENCHMARKS, 'Phase1_标准18个基准')]
@@ -404,6 +471,8 @@ def main():
         phases = [(HIGH_DIMENSIONAL, 'Phase2_高维数据集')]
     elif args.phase == 3:
         phases = [(LARGE_SCALE, 'Phase3_大规模数据集')]
+    elif args.phase == 4:
+        phases = [(HARDEST_20, 'Phase4_TabZilla最难20个')]
     
     for datasets, phase_name in phases:
         run_phase(datasets, phase_name)

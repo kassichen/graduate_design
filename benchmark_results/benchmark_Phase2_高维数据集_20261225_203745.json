@@ -1,0 +1,153 @@
+{
+  "Arcene": {
+    "n_samples": 200,
+    "n_features": 10000,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.75,
+      "time": 0.14
+    },
+    "Logistic Reg": {
+      "score": 0.75,
+      "time": 0.117
+    },
+    "XGBoost": {
+      "score": 0.7333,
+      "time": 1.069
+    },
+    "LightGBM": {
+      "score": 0.7667,
+      "time": 0.623
+    },
+    "CatBoost": {
+      "score": 0.7333,
+      "time": 7.965
+    },
+    "TabPFN v2": {
+      "score": 0.7667,
+      "time": 0.886
+    },
+    "TabICL v2": {
+      "score": 0.8667,
+      "time": 1.029
+    },
+    "TabDPT": {
+      "score": 0.6,
+      "time": 2.221
+    }
+  },
+  "Madelon": {
+    "n_samples": 2600,
+    "n_features": 500,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7064,
+      "time": 0.193
+    },
+    "Logistic Reg": {
+      "score": 0.5564,
+      "time": 0.024
+    },
+    "XGBoost": {
+      "score": 0.7744,
+      "time": 0.489
+    },
+    "LightGBM": {
+      "score": 0.8,
+      "time": 0.26
+    },
+    "CatBoost": {
+      "score": 0.8321,
+      "time": 0.788
+    },
+    "TabPFN v2": {
+      "score": 0.8833,
+      "time": 90.317
+    },
+    "TabICL v2": {
+      "score": 0.8974,
+      "time": 4.145
+    },
+    "TabDPT": {
+      "score": 0.6859,
+      "time": 2.306
+    }
+  },
+  "isolet": {
+    "n_samples": 7797,
+    "n_features": 617,
+    "n_classes": 26,
+    "Random Forest": {
+      "score": 0.9427,
+      "time": 0.541
+    },
+    "Logistic Reg": {
+      "score": 0.9551,
+      "time": 0.443
+    },
+    "XGBoost": {
+      "score": 0.9402,
+      "time": 10.503
+    },
+    "LightGBM": {
+      "score": 0.9517,
+      "time": 8.618
+    },
+    "CatBoost": {
+      "score": 0.8897,
+      "time": 45.512
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.358,
+      "error": "TabPFNValidationError: Number of classes `26` exceeds the maximum number of classes `10` officially sup"
+    },
+    "TabICL v2": {
+      "score": 0.9667,
+      "time": 10.337
+    },
+    "TabDPT": {
+      "score": 0.9692,
+      "time": 8.707
+    }
+  },
+  "Gisette": {
+    "n_samples": 7000,
+    "n_features": 5000,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.9681,
+      "time": 0.453
+    },
+    "Logistic Reg": {
+      "score": 0.9781,
+      "time": 0.168
+    },
+    "XGBoost": {
+      "score": 0.0,
+      "time": 0.0,
+      "error": "ValueError: Invalid classes inferred from unique values of `y`.  Expected: [0 1], got [-1  1"
+    },
+    "LightGBM": {
+      "score": 0.9833,
+      "time": 5.9
+    },
+    "CatBoost": {
+      "score": 0.9729,
+      "time": 7.025
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 11.242,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 2,100 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.9833,
+      "time": 8.836
+    },
+    "TabDPT": {
+      "score": 0.5,
+      "time": 12.134
+    }
+  }
+}

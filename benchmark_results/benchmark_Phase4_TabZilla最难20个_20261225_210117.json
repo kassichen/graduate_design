@@ -1,0 +1,802 @@
+{
+  "audiology": {
+    "n_samples": 226,
+    "n_features": 69,
+    "n_classes": 24,
+    "Random Forest": {
+      "score": 0.75,
+      "time": 0.133
+    },
+    "Logistic Reg": {
+      "score": 0.7794,
+      "time": 0.019
+    },
+    "XGBoost": {
+      "score": 0.0,
+      "time": 0.001,
+      "error": "ValueError: Invalid classes inferred from unique values of `y`.  Expected: [ 0  1  2  3  4  "
+    },
+    "LightGBM": {
+      "score": 0.7059,
+      "time": 0.525
+    },
+    "CatBoost": {
+      "score": 0.7647,
+      "time": 0.314
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.155,
+      "error": "TabPFNValidationError: Number of classes `21` exceeds the maximum number of classes `10` officially sup"
+    },
+    "TabICL v2": {
+      "score": 0.8235,
+      "time": 1.162
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 11.047,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "lymph": {
+    "n_samples": 148,
+    "n_features": 3,
+    "n_classes": 4,
+    "Random Forest": {
+      "score": 0.6667,
+      "time": 0.147
+    },
+    "Logistic Reg": {
+      "score": 0.6667,
+      "time": 0.005
+    },
+    "XGBoost": {
+      "score": 0.6667,
+      "time": 0.071
+    },
+    "LightGBM": {
+      "score": 0.6444,
+      "time": 0.033
+    },
+    "CatBoost": {
+      "score": 0.6444,
+      "time": 0.122
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.103,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.285,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 3.644,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "colic": {
+    "n_samples": 368,
+    "n_features": 7,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7387,
+      "time": 0.134
+    },
+    "Logistic Reg": {
+      "score": 0.6486,
+      "time": 0.003
+    },
+    "XGBoost": {
+      "score": 0.7117,
+      "time": 0.06
+    },
+    "LightGBM": {
+      "score": 0.6847,
+      "time": 0.032
+    },
+    "CatBoost": {
+      "score": 0.7117,
+      "time": 0.13
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.095,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.275,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.003,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "credit-approval": {
+    "n_samples": 690,
+    "n_features": 6,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7778,
+      "time": 0.215
+    },
+    "Logistic Reg": {
+      "score": 0.744,
+      "time": 0.004
+    },
+    "XGBoost": {
+      "score": 0.7729,
+      "time": 0.053
+    },
+    "LightGBM": {
+      "score": 0.7536,
+      "time": 0.049
+    },
+    "CatBoost": {
+      "score": 0.8068,
+      "time": 0.158
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.096,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.259,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.06,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "credit-g": {
+    "n_samples": 1000,
+    "n_features": 7,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.69,
+      "time": 0.155
+    },
+    "Logistic Reg": {
+      "score": 0.6967,
+      "time": 0.003
+    },
+    "XGBoost": {
+      "score": 0.6733,
+      "time": 0.065
+    },
+    "LightGBM": {
+      "score": 0.7033,
+      "time": 0.09
+    },
+    "CatBoost": {
+      "score": 0.6933,
+      "time": 0.172
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.105,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.285,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.007,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "splice": {
+    "n_samples": 3190,
+    "n_features": 60,
+    "n_classes": 3,
+    "Random Forest": {
+      "score": 0.9498,
+      "time": 0.244
+    },
+    "Logistic Reg": {
+      "score": 0.8276,
+      "time": 0.018
+    },
+    "XGBoost": {
+      "score": 0.9592,
+      "time": 0.211
+    },
+    "LightGBM": {
+      "score": 0.9592,
+      "time": 0.412
+    },
+    "CatBoost": {
+      "score": 0.9478,
+      "time": 0.248
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.231,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.284,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 0.325,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "profb": {
+    "n_samples": 672,
+    "n_features": 5,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.6733,
+      "time": 0.171
+    },
+    "Logistic Reg": {
+      "score": 0.6683,
+      "time": 0.002
+    },
+    "XGBoost": {
+      "score": 0.6485,
+      "time": 0.054
+    },
+    "LightGBM": {
+      "score": 0.6386,
+      "time": 0.054
+    },
+    "CatBoost": {
+      "score": 0.6782,
+      "time": 0.154
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.111,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.288,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.106,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "elevators": {
+    "n_samples": 16599,
+    "n_features": 18,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.859,
+      "time": 0.206
+    },
+    "Logistic Reg": {
+      "score": 0.895,
+      "time": 0.036
+    },
+    "XGBoost": {
+      "score": 0.8894,
+      "time": 0.084
+    },
+    "LightGBM": {
+      "score": 0.8853,
+      "time": 0.17
+    },
+    "CatBoost": {
+      "score": 0.8849,
+      "time": 0.299
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.198,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.225,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.001,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "socmob": {
+    "n_samples": 1156,
+    "n_features": 1,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8905,
+      "time": 0.146
+    },
+    "Logistic Reg": {
+      "score": 0.902,
+      "time": 0.003
+    },
+    "XGBoost": {
+      "score": 0.9164,
+      "time": 0.052
+    },
+    "LightGBM": {
+      "score": 0.9135,
+      "time": 0.064
+    },
+    "CatBoost": {
+      "score": 0.9222,
+      "time": 0.148
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.106,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.265,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 0.943,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "ada_agnostic": {
+    "n_samples": 4562,
+    "n_features": 48,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8371,
+      "time": 0.196
+    },
+    "Logistic Reg": {
+      "score": 0.8393,
+      "time": 0.014
+    },
+    "XGBoost": {
+      "score": 0.8408,
+      "time": 0.071
+    },
+    "LightGBM": {
+      "score": 0.8386,
+      "time": 0.16
+    },
+    "CatBoost": {
+      "score": 0.8539,
+      "time": 0.302
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.233,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.297,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.098,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "kc1": {
+    "n_samples": 2109,
+    "n_features": 21,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8657,
+      "time": 0.18
+    },
+    "Logistic Reg": {
+      "score": 0.8531,
+      "time": 0.01
+    },
+    "XGBoost": {
+      "score": 0.8657,
+      "time": 0.059
+    },
+    "LightGBM": {
+      "score": 0.8578,
+      "time": 0.131
+    },
+    "CatBoost": {
+      "score": 0.861,
+      "time": 0.252
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.123,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.248,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.098,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "Bioresponse": {
+    "n_samples": 3751,
+    "n_features": 1776,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7735,
+      "time": 0.279
+    },
+    "Logistic Reg": {
+      "score": 0.7282,
+      "time": 0.307
+    },
+    "XGBoost": {
+      "score": 0.7771,
+      "time": 0.809
+    },
+    "LightGBM": {
+      "score": 0.7869,
+      "time": 0.816
+    },
+    "CatBoost": {
+      "score": 0.7602,
+      "time": 1.269
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 2.272,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.364,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 10.458,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "phoneme": {
+    "n_samples": 5404,
+    "n_features": 5,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8946,
+      "time": 0.23
+    },
+    "Logistic Reg": {
+      "score": 0.7337,
+      "time": 0.005
+    },
+    "XGBoost": {
+      "score": 0.8816,
+      "time": 0.08
+    },
+    "LightGBM": {
+      "score": 0.881,
+      "time": 0.143
+    },
+    "CatBoost": {
+      "score": 0.8711,
+      "time": 0.251
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.143,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.327,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.036,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "one-hundred-plants-texture": {
+    "n_samples": 1599,
+    "n_features": 64,
+    "n_classes": 100,
+    "Random Forest": {
+      "score": 0.8479,
+      "time": 0.253
+    },
+    "Logistic Reg": {
+      "score": 0.8542,
+      "time": 0.339
+    },
+    "XGBoost": {
+      "score": 0.7729,
+      "time": 2.469
+    },
+    "LightGBM": {
+      "score": 0.7729,
+      "time": 8.484
+    },
+    "CatBoost": {
+      "score": 0.8271,
+      "time": 11.637
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.103,
+      "error": "TabPFNValidationError: Number of classes `100` exceeds the maximum number of classes `10` officially su"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.313,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.531,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "qsar-biodeg": {
+    "n_samples": 1055,
+    "n_features": 41,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8675,
+      "time": 0.217
+    },
+    "Logistic Reg": {
+      "score": 0.8738,
+      "time": 0.016
+    },
+    "XGBoost": {
+      "score": 0.8644,
+      "time": 0.086
+    },
+    "LightGBM": {
+      "score": 0.8801,
+      "time": 0.18
+    },
+    "CatBoost": {
+      "score": 0.8644,
+      "time": 0.314
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.156,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.313,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.789,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "nomao": {
+    "n_samples": 30000,
+    "n_features": 89,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.9692,
+      "time": 0.33
+    },
+    "Logistic Reg": {
+      "score": 0.9347,
+      "time": 0.292
+    },
+    "XGBoost": {
+      "score": 0.9729,
+      "time": 0.212
+    },
+    "LightGBM": {
+      "score": 0.9708,
+      "time": 0.336
+    },
+    "CatBoost": {
+      "score": 0.9694,
+      "time": 1.218
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.882,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.324,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.608,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "cnae-9": {
+    "n_samples": 1080,
+    "n_features": 856,
+    "n_classes": 9,
+    "Random Forest": {
+      "score": 0.9105,
+      "time": 0.221
+    },
+    "Logistic Reg": {
+      "score": 0.9506,
+      "time": 0.038
+    },
+    "XGBoost": {
+      "score": 0.9074,
+      "time": 0.833
+    },
+    "LightGBM": {
+      "score": 0.8241,
+      "time": 0.822
+    },
+    "CatBoost": {
+      "score": 0.9136,
+      "time": 0.488
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.842,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.322,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.552,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "GesturePhaseSegmentationProcessed": {
+    "n_samples": 9873,
+    "n_features": 32,
+    "n_classes": 5,
+    "Random Forest": {
+      "score": 0.659,
+      "time": 0.305
+    },
+    "Logistic Reg": {
+      "score": 0.4703,
+      "time": 0.095
+    },
+    "XGBoost": {
+      "score": 0.6739,
+      "time": 0.757
+    },
+    "LightGBM": {
+      "score": 0.6671,
+      "time": 0.833
+    },
+    "CatBoost": {
+      "score": 0.6151,
+      "time": 0.763
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.289,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.311,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 5.659,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "SpeedDating": {
+    "n_samples": 8378,
+    "n_features": 59,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8584,
+      "time": 0.245
+    },
+    "Logistic Reg": {
+      "score": 0.8492,
+      "time": 0.016
+    },
+    "XGBoost": {
+      "score": 0.8644,
+      "time": 0.111
+    },
+    "LightGBM": {
+      "score": 0.8636,
+      "time": 0.209
+    },
+    "CatBoost": {
+      "score": 0.8596,
+      "time": 0.397
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.398,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.31,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.513,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  },
+  "jasmine": {
+    "n_samples": 2984,
+    "n_features": 8,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7701,
+      "time": 0.224
+    },
+    "Logistic Reg": {
+      "score": 0.7288,
+      "time": 0.006
+    },
+    "XGBoost": {
+      "score": 0.7467,
+      "time": 0.078
+    },
+    "LightGBM": {
+      "score": 0.7533,
+      "time": 0.126
+    },
+    "CatBoost": {
+      "score": 0.7757,
+      "time": 0.21
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.124,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabICL v2": {
+      "score": 0.0,
+      "time": 0.307,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    },
+    "TabDPT": {
+      "score": 0.0,
+      "time": 1.218,
+      "error": "RuntimeError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronou"
+    }
+  }
+}

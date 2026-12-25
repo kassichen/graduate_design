@@ -1,0 +1,254 @@
+[
+  {
+    "data_id": 7,
+    "name": "audiology",
+    "instances": 226.0,
+    "features": 70.0,
+    "classes": 24.0
+  },
+  {
+    "data_id": 10,
+    "name": "lymph",
+    "instances": 148.0,
+    "features": 19.0,
+    "classes": 4.0
+  },
+  {
+    "data_id": 11,
+    "name": "balance-scale",
+    "instances": 625.0,
+    "features": 5.0,
+    "classes": 3.0
+  },
+  {
+    "data_id": 14,
+    "name": "mfeat-fourier",
+    "instances": 2000.0,
+    "features": 77.0,
+    "classes": 10.0
+  },
+  {
+    "data_id": 22,
+    "name": "mfeat-zernike",
+    "instances": 2000.0,
+    "features": 48.0,
+    "classes": 10.0
+  },
+  {
+    "data_id": 25,
+    "name": "colic",
+    "instances": 368.0,
+    "features": 27.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 29,
+    "name": "credit-approval",
+    "instances": 690.0,
+    "features": 16.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 31,
+    "name": "credit-g",
+    "instances": 1000.0,
+    "features": 21.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 46,
+    "name": "splice",
+    "instances": 3190.0,
+    "features": 61.0,
+    "classes": 3.0
+  },
+  {
+    "data_id": 51,
+    "name": "heart-h",
+    "instances": 294.0,
+    "features": 14.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 54,
+    "name": "vehicle",
+    "instances": 846.0,
+    "features": 19.0,
+    "classes": 4.0
+  },
+  {
+    "data_id": 151,
+    "name": "electricity",
+    "instances": 45312.0,
+    "features": 9.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 470,
+    "name": "profb",
+    "instances": 672.0,
+    "features": 10.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 846,
+    "name": "elevators",
+    "instances": 16599.0,
+    "features": 19.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 934,
+    "name": "socmob",
+    "instances": 1156.0,
+    "features": 6.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1043,
+    "name": "ada_agnostic",
+    "instances": 4562.0,
+    "features": 49.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1067,
+    "name": "kc1",
+    "instances": 2109.0,
+    "features": 22.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1567,
+    "name": "poker-hand",
+    "instances": 1025009.0,
+    "features": 11.0,
+    "classes": 10.0
+  },
+  {
+    "data_id": 4134,
+    "name": "Bioresponse",
+    "instances": 3751.0,
+    "features": 1777.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1489,
+    "name": "phoneme",
+    "instances": 5404.0,
+    "features": 6.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1493,
+    "name": "one-hundred-plants-texture",
+    "instances": 1599.0,
+    "features": 65.0,
+    "classes": 100.0
+  },
+  {
+    "data_id": 1494,
+    "name": "qsar-biodeg",
+    "instances": 1055.0,
+    "features": 42.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1486,
+    "name": "nomao",
+    "instances": 34465.0,
+    "features": 119.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1468,
+    "name": "cnae-9",
+    "instances": 1080.0,
+    "features": 857.0,
+    "classes": 9.0
+  },
+  {
+    "data_id": 1459,
+    "name": "artificial-characters",
+    "instances": 10218.0,
+    "features": 8.0,
+    "classes": 10.0
+  },
+  {
+    "data_id": 4538,
+    "name": "GesturePhaseSegmentationProcessed",
+    "instances": 9873.0,
+    "features": 33.0,
+    "classes": 5.0
+  },
+  {
+    "data_id": 334,
+    "name": "monks-problems-2",
+    "instances": 601.0,
+    "features": 7.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 23512,
+    "name": "higgs",
+    "instances": 98050.0,
+    "features": 29.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 40536,
+    "name": "SpeedDating",
+    "instances": 8378.0,
+    "features": 121.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 40981,
+    "name": "Australian",
+    "instances": 690.0,
+    "features": 15.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 41027,
+    "name": "jungle_chess_2pcs_raw_endgame_complete",
+    "instances": 44819.0,
+    "features": 7.0,
+    "classes": 3.0
+  },
+  {
+    "data_id": 41150,
+    "name": "MiniBooNE",
+    "instances": 130064.0,
+    "features": 51.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 41159,
+    "name": "guillermo",
+    "instances": 20000.0,
+    "features": 4297.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 41143,
+    "name": "jasmine",
+    "instances": 2984.0,
+    "features": 145.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 1169,
+    "name": "airlines",
+    "instances": 539383.0,
+    "features": 8.0,
+    "classes": 2.0
+  },
+  {
+    "data_id": 41147,
+    "name": "albert",
+    "instances": 425240.0,
+    "features": 79.0,
+    "classes": 2.0
+  }
+]

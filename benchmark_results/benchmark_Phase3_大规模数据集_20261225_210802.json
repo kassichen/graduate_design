@@ -1,0 +1,192 @@
+{
+  "electricity": {
+    "n_samples": 30000,
+    "n_features": 7,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8773,
+      "time": 0.313
+    },
+    "Logistic Reg": {
+      "score": 0.7629,
+      "time": 0.017
+    },
+    "XGBoost": {
+      "score": 0.8722,
+      "time": 0.221
+    },
+    "LightGBM": {
+      "score": 0.8602,
+      "time": 0.227
+    },
+    "CatBoost": {
+      "score": 0.8506,
+      "time": 0.516
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 8.624,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 9,000 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.8591,
+      "time": 2.76
+    },
+    "TabDPT": {
+      "score": 0.8537,
+      "time": 34.539
+    }
+  },
+  "letter": {
+    "n_samples": 20000,
+    "n_features": 16,
+    "n_classes": 26,
+    "Random Forest": {
+      "score": 0.964,
+      "time": 0.301
+    },
+    "Logistic Reg": {
+      "score": 0.7678,
+      "time": 0.402
+    },
+    "XGBoost": {
+      "score": 0.9603,
+      "time": 1.865
+    },
+    "LightGBM": {
+      "score": 0.9645,
+      "time": 4.096
+    },
+    "CatBoost": {
+      "score": 0.9372,
+      "time": 1.223
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.106,
+      "error": "TabPFNValidationError: Number of classes `26` exceeds the maximum number of classes `10` officially sup"
+    },
+    "TabICL v2": {
+      "score": 0.988,
+      "time": 4.372
+    },
+    "TabDPT": {
+      "score": 0.989,
+      "time": 43.255
+    }
+  },
+  "MiniBooNE": {
+    "n_samples": 30000,
+    "n_features": 50,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.9287,
+      "time": 0.84
+    },
+    "Logistic Reg": {
+      "score": 0.8687,
+      "time": 0.221
+    },
+    "XGBoost": {
+      "score": 0.9379,
+      "time": 0.27
+    },
+    "LightGBM": {
+      "score": 0.9388,
+      "time": 0.269
+    },
+    "CatBoost": {
+      "score": 0.9378,
+      "time": 0.819
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 2.005,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 9,000 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.9493,
+      "time": 4.108
+    },
+    "TabDPT": {
+      "score": 0.9361,
+      "time": 26.869
+    }
+  },
+  "higgs": {
+    "n_samples": 30000,
+    "n_features": 28,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.7072,
+      "time": 0.646
+    },
+    "Logistic Reg": {
+      "score": 0.6356,
+      "time": 0.031
+    },
+    "XGBoost": {
+      "score": 0.7019,
+      "time": 0.177
+    },
+    "LightGBM": {
+      "score": 0.7111,
+      "time": 0.206
+    },
+    "CatBoost": {
+      "score": 0.7087,
+      "time": 0.775
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 1.508,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 9,000 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.719,
+      "time": 2.953
+    },
+    "TabDPT": {
+      "score": 0.7188,
+      "time": 26.124
+    }
+  },
+  "guillermo": {
+    "n_samples": 20000,
+    "n_features": 4296,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8083,
+      "time": 2.932
+    },
+    "Logistic Reg": {
+      "score": 0.6598,
+      "time": 5.066
+    },
+    "XGBoost": {
+      "score": 0.8227,
+      "time": 20.901
+    },
+    "LightGBM": {
+      "score": 0.825,
+      "time": 11.838
+    },
+    "CatBoost": {
+      "score": 0.8125,
+      "time": 12.542
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 19.235,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 6,000 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.8213,
+      "time": 93.552
+    },
+    "TabDPT": {
+      "score": 0.6573,
+      "time": 23.035
+    }
+  }
+}

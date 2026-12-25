@@ -29,7 +29,11 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 # ============================================================
 print("=" * 60)
 print("获取 ARCHS4 人类基因矩阵文件...")
-h5_file = a4.download.counts('human', version='latest')
+LOCAL_H5 = r'D:\graduation_project\raw_data\human_gene_v2.latest.h5'
+if os.path.exists(LOCAL_H5):
+    h5_file = LOCAL_H5
+else:
+    h5_file = a4.download.counts('human', version='latest', path=OUTPUT_DIR)
 print(f"数据文件: {h5_file}")
 
 # ============================================================

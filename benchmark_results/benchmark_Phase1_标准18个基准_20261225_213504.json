@@ -1,0 +1,674 @@
+{
+  "kr-vs-kp": {
+    "n_samples": 3196,
+    "n_features": 36,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.9896,
+      "time": 0.225
+    },
+    "Logistic Reg": {
+      "score": 0.9708,
+      "time": 0.012
+    },
+    "XGBoost": {
+      "score": 0.9948,
+      "time": 0.186
+    },
+    "LightGBM": {
+      "score": 0.9969,
+      "time": 0.226
+    },
+    "CatBoost": {
+      "score": 0.9937,
+      "time": 0.395
+    },
+    "TabPFN v2": {
+      "score": 0.9958,
+      "time": 1.971
+    },
+    "TabICL v2": {
+      "score": 0.9969,
+      "time": 0.967
+    },
+    "TabDPT": {
+      "score": 0.9958,
+      "time": 3.827
+    }
+  },
+  "letter": {
+    "n_samples": 20000,
+    "n_features": 16,
+    "n_classes": 26,
+    "Random Forest": {
+      "score": 0.964,
+      "time": 0.313
+    },
+    "Logistic Reg": {
+      "score": 0.7678,
+      "time": 0.411
+    },
+    "XGBoost": {
+      "score": 0.9603,
+      "time": 1.832
+    },
+    "LightGBM": {
+      "score": 0.9645,
+      "time": 3.938
+    },
+    "CatBoost": {
+      "score": 0.9372,
+      "time": 1.235
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.101,
+      "error": "TabPFNValidationError: Number of classes `26` exceeds the maximum number of classes `10` officially sup"
+    },
+    "TabICL v2": {
+      "score": 0.988,
+      "time": 4.252
+    },
+    "TabDPT": {
+      "score": 0.9883,
+      "time": 43.895
+    }
+  },
+  "mfeat-factors": {
+    "n_samples": 2000,
+    "n_features": 216,
+    "n_classes": 10,
+    "Random Forest": {
+      "score": 0.9567,
+      "time": 0.228
+    },
+    "Logistic Reg": {
+      "score": 0.97,
+      "time": 0.065
+    },
+    "XGBoost": {
+      "score": 0.9583,
+      "time": 0.82
+    },
+    "LightGBM": {
+      "score": 0.9633,
+      "time": 1.511
+    },
+    "CatBoost": {
+      "score": 0.9433,
+      "time": 3.978
+    },
+    "TabPFN v2": {
+      "score": 0.9733,
+      "time": 5.021
+    },
+    "TabICL v2": {
+      "score": 0.9833,
+      "time": 2.186
+    },
+    "TabDPT": {
+      "score": 0.98,
+      "time": 3.549
+    }
+  },
+  "mfeat-pixel": {
+    "n_samples": 2000,
+    "n_features": 240,
+    "n_classes": 10,
+    "Random Forest": {
+      "score": 0.9683,
+      "time": 0.239
+    },
+    "Logistic Reg": {
+      "score": 0.96,
+      "time": 0.054
+    },
+    "XGBoost": {
+      "score": 0.9583,
+      "time": 0.514
+    },
+    "LightGBM": {
+      "score": 0.9683,
+      "time": 1.6
+    },
+    "CatBoost": {
+      "score": 0.955,
+      "time": 0.623
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 1.586,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 600 test samples.\n\nThis is issue is usually caused by on"
+    },
+    "TabICL v2": {
+      "score": 0.98,
+      "time": 9.987
+    },
+    "TabDPT": {
+      "score": 0.9733,
+      "time": 7.002
+    }
+  },
+  "mfeat-zernike": {
+    "n_samples": 2000,
+    "n_features": 47,
+    "n_classes": 10,
+    "Random Forest": {
+      "score": 0.7617,
+      "time": 0.237
+    },
+    "Logistic Reg": {
+      "score": 0.8167,
+      "time": 0.065
+    },
+    "XGBoost": {
+      "score": 0.765,
+      "time": 0.651
+    },
+    "LightGBM": {
+      "score": 0.7683,
+      "time": 1.342
+    },
+    "CatBoost": {
+      "score": 0.7867,
+      "time": 1.905
+    },
+    "TabPFN v2": {
+      "score": 0.8767,
+      "time": 1.281
+    },
+    "TabICL v2": {
+      "score": 0.8933,
+      "time": 0.911
+    },
+    "TabDPT": {
+      "score": 0.905,
+      "time": 5.707
+    }
+  },
+  "cmc": {
+    "n_samples": 1473,
+    "n_features": 2,
+    "n_classes": 3,
+    "Random Forest": {
+      "score": 0.4796,
+      "time": 0.219
+    },
+    "Logistic Reg": {
+      "score": 0.4729,
+      "time": 0.006
+    },
+    "XGBoost": {
+      "score": 0.4977,
+      "time": 0.172
+    },
+    "LightGBM": {
+      "score": 0.5181,
+      "time": 0.335
+    },
+    "CatBoost": {
+      "score": 0.5,
+      "time": 0.174
+    },
+    "TabPFN v2": {
+      "score": 0.5498,
+      "time": 0.241
+    },
+    "TabICL v2": {
+      "score": 0.5475,
+      "time": 0.54
+    },
+    "TabDPT": {
+      "score": 0.5475,
+      "time": 6.716
+    }
+  },
+  "optdigits": {
+    "n_samples": 5620,
+    "n_features": 64,
+    "n_classes": 10,
+    "Random Forest": {
+      "score": 0.9852,
+      "time": 0.236
+    },
+    "Logistic Reg": {
+      "score": 0.9703,
+      "time": 0.09
+    },
+    "XGBoost": {
+      "score": 0.9757,
+      "time": 0.495
+    },
+    "LightGBM": {
+      "score": 0.981,
+      "time": 1.541
+    },
+    "CatBoost": {
+      "score": 0.9733,
+      "time": 0.521
+    },
+    "TabPFN v2": {
+      "score": 0.9887,
+      "time": 173.007
+    },
+    "TabICL v2": {
+      "score": 0.9964,
+      "time": 2.988
+    },
+    "TabDPT": {
+      "score": 0.9958,
+      "time": 11.477
+    }
+  },
+  "page-blocks": {
+    "n_samples": 5473,
+    "n_features": 10,
+    "n_classes": 5,
+    "Random Forest": {
+      "score": 0.9769,
+      "time": 0.221
+    },
+    "Logistic Reg": {
+      "score": 0.9604,
+      "time": 0.04
+    },
+    "XGBoost": {
+      "score": 0.9738,
+      "time": 0.25
+    },
+    "LightGBM": {
+      "score": 0.9756,
+      "time": 0.599
+    },
+    "CatBoost": {
+      "score": 0.9769,
+      "time": 0.476
+    },
+    "TabPFN v2": {
+      "score": 0.9823,
+      "time": 1.83
+    },
+    "TabICL v2": {
+      "score": 0.9787,
+      "time": 0.903
+    },
+    "TabDPT": {
+      "score": 0.9817,
+      "time": 10.52
+    }
+  },
+  "pendigits": {
+    "n_samples": 10992,
+    "n_features": 16,
+    "n_classes": 10,
+    "Random Forest": {
+      "score": 0.9912,
+      "time": 0.246
+    },
+    "Logistic Reg": {
+      "score": 0.9469,
+      "time": 0.149
+    },
+    "XGBoost": {
+      "score": 0.9888,
+      "time": 0.47
+    },
+    "LightGBM": {
+      "score": 0.9912,
+      "time": 1.132
+    },
+    "CatBoost": {
+      "score": 0.9894,
+      "time": 0.626
+    },
+    "TabPFN v2": {
+      "score": 0.9951,
+      "time": 168.969
+    },
+    "TabICL v2": {
+      "score": 0.9976,
+      "time": 2.73
+    },
+    "TabDPT": {
+      "score": 0.9967,
+      "time": 16.729
+    }
+  },
+  "segment": {
+    "n_samples": 2310,
+    "n_features": 19,
+    "n_classes": 7,
+    "Random Forest": {
+      "score": 0.9711,
+      "time": 0.241
+    },
+    "Logistic Reg": {
+      "score": 0.938,
+      "time": 0.048
+    },
+    "XGBoost": {
+      "score": 0.9769,
+      "time": 0.253
+    },
+    "LightGBM": {
+      "score": 0.9769,
+      "time": 0.819
+    },
+    "CatBoost": {
+      "score": 0.9668,
+      "time": 0.586
+    },
+    "TabPFN v2": {
+      "score": 0.974,
+      "time": 0.802
+    },
+    "TabICL v2": {
+      "score": 0.9784,
+      "time": 0.675
+    },
+    "TabDPT": {
+      "score": 0.9812,
+      "time": 4.01
+    }
+  },
+  "sonar": {
+    "n_samples": 208,
+    "n_features": 60,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8571,
+      "time": 0.18
+    },
+    "Logistic Reg": {
+      "score": 0.746,
+      "time": 0.011
+    },
+    "XGBoost": {
+      "score": 0.8254,
+      "time": 0.05
+    },
+    "LightGBM": {
+      "score": 0.7937,
+      "time": 0.032
+    },
+    "CatBoost": {
+      "score": 0.8095,
+      "time": 0.283
+    },
+    "TabPFN v2": {
+      "score": 0.7778,
+      "time": 0.222
+    },
+    "TabICL v2": {
+      "score": 0.873,
+      "time": 0.654
+    },
+    "TabDPT": {
+      "score": 0.873,
+      "time": 3.415
+    }
+  },
+  "spambase": {
+    "n_samples": 4601,
+    "n_features": 57,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.9566,
+      "time": 0.228
+    },
+    "Logistic Reg": {
+      "score": 0.9283,
+      "time": 0.016
+    },
+    "XGBoost": {
+      "score": 0.9544,
+      "time": 0.117
+    },
+    "LightGBM": {
+      "score": 0.9522,
+      "time": 0.196
+    },
+    "CatBoost": {
+      "score": 0.9544,
+      "time": 0.355
+    },
+    "TabPFN v2": {
+      "score": 0.9609,
+      "time": 193.222
+    },
+    "TabICL v2": {
+      "score": 0.9674,
+      "time": 5.356
+    },
+    "TabDPT": {
+      "score": 0.9652,
+      "time": 5.71
+    }
+  },
+  "splice": {
+    "n_samples": 3190,
+    "n_features": 60,
+    "n_classes": 3,
+    "Random Forest": {
+      "score": 0.9498,
+      "time": 0.214
+    },
+    "Logistic Reg": {
+      "score": 0.8276,
+      "time": 0.016
+    },
+    "XGBoost": {
+      "score": 0.9592,
+      "time": 0.215
+    },
+    "LightGBM": {
+      "score": 0.9592,
+      "time": 0.442
+    },
+    "CatBoost": {
+      "score": 0.9478,
+      "time": 0.293
+    },
+    "TabPFN v2": {
+      "score": 0.9613,
+      "time": 3.546
+    },
+    "TabICL v2": {
+      "score": 0.9603,
+      "time": 1.309
+    },
+    "TabDPT": {
+      "score": 0.9551,
+      "time": 5.444
+    }
+  },
+  "vehicle": {
+    "n_samples": 846,
+    "n_features": 18,
+    "n_classes": 4,
+    "Random Forest": {
+      "score": 0.7598,
+      "time": 0.226
+    },
+    "Logistic Reg": {
+      "score": 0.8189,
+      "time": 0.024
+    },
+    "XGBoost": {
+      "score": 0.7677,
+      "time": 0.21
+    },
+    "LightGBM": {
+      "score": 0.7874,
+      "time": 0.432
+    },
+    "CatBoost": {
+      "score": 0.7913,
+      "time": 0.325
+    },
+    "TabPFN v2": {
+      "score": 0.8504,
+      "time": 5.911
+    },
+    "TabICL v2": {
+      "score": 0.8937,
+      "time": 2.898
+    },
+    "TabDPT": {
+      "score": 0.8898,
+      "time": 10.452
+    }
+  },
+  "waveform-5000": {
+    "n_samples": 5000,
+    "n_features": 40,
+    "n_classes": 3,
+    "Random Forest": {
+      "score": 0.8527,
+      "time": 0.25
+    },
+    "Logistic Reg": {
+      "score": 0.866,
+      "time": 0.029
+    },
+    "XGBoost": {
+      "score": 0.862,
+      "time": 0.417
+    },
+    "LightGBM": {
+      "score": 0.8653,
+      "time": 0.508
+    },
+    "CatBoost": {
+      "score": 0.8487,
+      "time": 0.552
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.946,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 1,500 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.8733,
+      "time": 6.895
+    },
+    "TabDPT": {
+      "score": 0.8753,
+      "time": 44.705
+    }
+  },
+  "electricity": {
+    "n_samples": 30000,
+    "n_features": 7,
+    "n_classes": 2,
+    "Random Forest": {
+      "score": 0.8773,
+      "time": 0.301
+    },
+    "Logistic Reg": {
+      "score": 0.7629,
+      "time": 0.016
+    },
+    "XGBoost": {
+      "score": 0.8722,
+      "time": 0.105
+    },
+    "LightGBM": {
+      "score": 0.8602,
+      "time": 0.169
+    },
+    "CatBoost": {
+      "score": 0.8506,
+      "time": 0.407
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.899,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 9,000 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.8591,
+      "time": 19.219
+    },
+    "TabDPT": {
+      "score": 0.8571,
+      "time": 168.029
+    }
+  },
+  "satimage": {
+    "n_samples": 6430,
+    "n_features": 36,
+    "n_classes": 6,
+    "Random Forest": {
+      "score": 0.9196,
+      "time": 0.255
+    },
+    "Logistic Reg": {
+      "score": 0.8642,
+      "time": 0.141
+    },
+    "XGBoost": {
+      "score": 0.9243,
+      "time": 0.499
+    },
+    "LightGBM": {
+      "score": 0.9228,
+      "time": 0.921
+    },
+    "CatBoost": {
+      "score": 0.9098,
+      "time": 0.513
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 3.374,
+      "error": "TabPFNCUDAOutOfMemoryError: CUDA out of memory with 1,929 test samples.\n\nThis is issue is usually caused by "
+    },
+    "TabICL v2": {
+      "score": 0.9435,
+      "time": 135.607
+    },
+    "TabDPT": {
+      "score": 0.9362,
+      "time": 15.648
+    }
+  },
+  "isolet": {
+    "n_samples": 7797,
+    "n_features": 617,
+    "n_classes": 26,
+    "Random Forest": {
+      "score": 0.9427,
+      "time": 0.604
+    },
+    "Logistic Reg": {
+      "score": 0.9551,
+      "time": 0.486
+    },
+    "XGBoost": {
+      "score": 0.9402,
+      "time": 11.714
+    },
+    "LightGBM": {
+      "score": 0.9517,
+      "time": 11.296
+    },
+    "CatBoost": {
+      "score": 0.8897,
+      "time": 52.239
+    },
+    "TabPFN v2": {
+      "score": 0.0,
+      "time": 0.323,
+      "error": "TabPFNValidationError: Number of classes `26` exceeds the maximum number of classes `10` officially sup"
+    },
+    "TabICL v2": {
+      "score": 0.9667,
+      "time": 313.767
+    },
+    "TabDPT": {
+      "score": 0.9688,
+      "time": 33.11
+    }
+  }
+}

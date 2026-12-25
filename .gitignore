@@ -60,3 +60,7 @@ archs4_download/
 
 # Other large files
 causal_foundation_model_total/
+*.pdf
+catboost_info/
+test_models.py
+benchmark_results/*.log
