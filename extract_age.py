@@ -2,8 +2,8 @@
 import h5py, numpy as np, re, time, os
 from collections import Counter
 
-H5 = r'D:\graduation_project\raw_data\human_gene_v2.latest.h5'
-OUT = r'D:\graduation_project\raw_data'
+H5 = r'D:\graduation_data\human_gene_v2.latest.h5'
+OUT = r'D:\graduation_data'
 N_GENES = 10000
 rng = np.random.RandomState(42)
 

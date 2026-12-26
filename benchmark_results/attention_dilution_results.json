@@ -1,0 +1,5716 @@
+{
+  "config": {
+    "quick": false,
+    "datasets": "ibd,gisette,madelon,age_archs4",
+    "dims": "",
+    "n_train": 600,
+    "n_test": 200,
+    "max_samples": 1200,
+    "max_rows": 8,
+    "no_baselines": false,
+    "out": "attention_dilution_results.json"
+  },
+  "datasets": {
+    "ibd": {
+      "dataset": "ibd",
+      "task": "class",
+      "n_train": 600,
+      "n_test": 200,
+      "metric": "accuracy",
+      "records": [
+        {
+          "d": 50,
+          "metric": "accuracy",
+          "C": 27,
+          "TabPFN": 0.539,
+          "attention": {
+            "all": {
+              "H_norm": 0.77334,
+              "eff_rank": 13.52833,
+              "eff_ratio": 0.50106,
+              "top1_mass": 0.26223,
+              "top10_mass": 0.7273,
+              "C": 27
+            },
+            "shallow": {
+              "H_norm": 0.83888
+            },
+            "middle": {
+              "H_norm": 0.73078
+            },
+            "deep": {
+              "H_norm": 0.75037
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.1086,
+                "H_norm": 0.9432,
+                "eff_rank": 22.39,
+                "eff_ratio": 0.8292,
+                "top1_mass": 0.09388,
+                "top10_mass": 0.52215,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.1262,
+                "H_norm": 0.9485,
+                "eff_rank": 22.79,
+                "eff_ratio": 0.8439,
+                "top1_mass": 0.07902,
+                "top10_mass": 0.55963,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 2.7585,
+                "H_norm": 0.837,
+                "eff_rank": 15.78,
+                "eff_ratio": 0.5843,
+                "top1_mass": 0.19156,
+                "top10_mass": 0.609,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 2.0657,
+                "H_norm": 0.6268,
+                "eff_rank": 7.89,
+                "eff_ratio": 0.2922,
+                "top1_mass": 0.38783,
+                "top10_mass": 0.78078,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 2.4828,
+                "H_norm": 0.7533,
+                "eff_rank": 11.97,
+                "eff_ratio": 0.4435,
+                "top1_mass": 0.30044,
+                "top10_mass": 0.77463,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.4328,
+                "H_norm": 0.7381,
+                "eff_rank": 11.39,
+                "eff_ratio": 0.4219,
+                "top1_mass": 0.31179,
+                "top10_mass": 0.77814,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.5401,
+                "H_norm": 0.7707,
+                "eff_rank": 12.68,
+                "eff_ratio": 0.4697,
+                "top1_mass": 0.27301,
+                "top10_mass": 0.78163,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.1786,
+                "H_norm": 0.661,
+                "eff_rank": 8.83,
+                "eff_ratio": 0.3272,
+                "top1_mass": 0.35633,
+                "top10_mass": 0.84493,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.5584,
+                "H_norm": 0.7762,
+                "eff_rank": 12.91,
+                "eff_ratio": 0.4783,
+                "top1_mass": 0.27226,
+                "top10_mass": 0.75097,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.2659,
+                "H_norm": 0.6875,
+                "eff_rank": 9.64,
+                "eff_ratio": 0.357,
+                "top1_mass": 0.33968,
+                "top10_mass": 0.79374,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.274,
+                "H_norm": 0.69,
+                "eff_rank": 9.72,
+                "eff_ratio": 0.3599,
+                "top1_mass": 0.35636,
+                "top10_mass": 0.78517,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 2.7943,
+                "H_norm": 0.8478,
+                "eff_rank": 16.35,
+                "eff_ratio": 0.6056,
+                "top1_mass": 0.1846,
+                "top10_mass": 0.74679,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.4675,
+            "XGBoost": 0.461,
+            "LogReg": 0.5195
+          },
+          "time": 1.62
+        },
+        {
+          "d": 100,
+          "metric": "accuracy",
+          "C": 52,
+          "TabPFN": 0.487,
+          "attention": {
+            "all": {
+              "H_norm": 0.77803,
+              "eff_rank": 23.73917,
+              "eff_ratio": 0.45651,
+              "top1_mass": 0.21289,
+              "top10_mass": 0.57549,
+              "C": 52
+            },
+            "shallow": {
+              "H_norm": 0.85915
+            },
+            "middle": {
+              "H_norm": 0.73315
+            },
+            "deep": {
+              "H_norm": 0.7418
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.815,
+                "H_norm": 0.9655,
+                "eff_rank": 45.38,
+                "eff_ratio": 0.8726,
+                "top1_mass": 0.0524,
+                "top10_mass": 0.30496,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.8087,
+                "H_norm": 0.9639,
+                "eff_rank": 45.09,
+                "eff_ratio": 0.8672,
+                "top1_mass": 0.04105,
+                "top10_mass": 0.324,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.4196,
+                "H_norm": 0.8654,
+                "eff_rank": 30.56,
+                "eff_ratio": 0.5876,
+                "top1_mass": 0.12897,
+                "top10_mass": 0.42586,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 2.5359,
+                "H_norm": 0.6418,
+                "eff_rank": 12.63,
+                "eff_ratio": 0.2428,
+                "top1_mass": 0.34355,
+                "top10_mass": 0.6472,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 2.9263,
+                "H_norm": 0.7406,
+                "eff_rank": 18.66,
+                "eff_ratio": 0.3588,
+                "top1_mass": 0.27013,
+                "top10_mass": 0.64528,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.9165,
+                "H_norm": 0.7381,
+                "eff_rank": 18.48,
+                "eff_ratio": 0.3553,
+                "top1_mass": 0.25506,
+                "top10_mass": 0.66167,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 3.024,
+                "H_norm": 0.7653,
+                "eff_rank": 20.57,
+                "eff_ratio": 0.3956,
+                "top1_mass": 0.22191,
+                "top10_mass": 0.65438,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.7209,
+                "H_norm": 0.6886,
+                "eff_rank": 15.19,
+                "eff_ratio": 0.2922,
+                "top1_mass": 0.26754,
+                "top10_mass": 0.72155,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 3.0916,
+                "H_norm": 0.7824,
+                "eff_rank": 22.01,
+                "eff_ratio": 0.4233,
+                "top1_mass": 0.19199,
+                "top10_mass": 0.61,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.5847,
+                "H_norm": 0.6541,
+                "eff_rank": 13.26,
+                "eff_ratio": 0.255,
+                "top1_mass": 0.31442,
+                "top10_mass": 0.66975,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.7223,
+                "H_norm": 0.689,
+                "eff_rank": 15.22,
+                "eff_ratio": 0.2926,
+                "top1_mass": 0.31562,
+                "top10_mass": 0.6608,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.3259,
+                "H_norm": 0.8417,
+                "eff_rank": 27.82,
+                "eff_ratio": 0.5351,
+                "top1_mass": 0.15208,
+                "top10_mass": 0.58046,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.474,
+            "XGBoost": 0.4221,
+            "LogReg": 0.474
+          },
+          "time": 1.36
+        },
+        {
+          "d": 200,
+          "metric": "accuracy",
+          "C": 102,
+          "TabPFN": 0.539,
+          "attention": {
+            "all": {
+              "H_norm": 0.78582,
+              "eff_rank": 42.89167,
+              "eff_ratio": 0.42051,
+              "top1_mass": 0.17981,
+              "top10_mass": 0.45397,
+              "C": 102
+            },
+            "shallow": {
+              "H_norm": 0.87312
+            },
+            "middle": {
+              "H_norm": 0.7406
+            },
+            "deep": {
+              "H_norm": 0.74372
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 4.4938,
+                "H_norm": 0.9716,
+                "eff_rank": 89.46,
+                "eff_ratio": 0.8771,
+                "top1_mass": 0.03376,
+                "top10_mass": 0.1884,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 4.4988,
+                "H_norm": 0.9727,
+                "eff_rank": 89.91,
+                "eff_ratio": 0.8814,
+                "top1_mass": 0.02134,
+                "top10_mass": 0.18073,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.0251,
+                "H_norm": 0.8703,
+                "eff_rank": 55.99,
+                "eff_ratio": 0.5489,
+                "top1_mass": 0.10699,
+                "top10_mass": 0.31066,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.1351,
+                "H_norm": 0.6779,
+                "eff_rank": 22.99,
+                "eff_ratio": 0.2254,
+                "top1_mass": 0.2772,
+                "top10_mass": 0.53205,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 3.4667,
+                "H_norm": 0.7496,
+                "eff_rank": 32.03,
+                "eff_ratio": 0.314,
+                "top1_mass": 0.23528,
+                "top10_mass": 0.53162,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.6159,
+                "H_norm": 0.7818,
+                "eff_rank": 37.19,
+                "eff_ratio": 0.3646,
+                "top1_mass": 0.19703,
+                "top10_mass": 0.49468,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 3.4481,
+                "H_norm": 0.7455,
+                "eff_rank": 31.44,
+                "eff_ratio": 0.3082,
+                "top1_mass": 0.21038,
+                "top10_mass": 0.55303,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.1702,
+                "H_norm": 0.6855,
+                "eff_rank": 23.81,
+                "eff_ratio": 0.2335,
+                "top1_mass": 0.25546,
+                "top10_mass": 0.59863,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 3.5431,
+                "H_norm": 0.7661,
+                "eff_rank": 34.57,
+                "eff_ratio": 0.339,
+                "top1_mass": 0.18256,
+                "top10_mass": 0.49094,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.0339,
+                "H_norm": 0.656,
+                "eff_rank": 20.78,
+                "eff_ratio": 0.2037,
+                "top1_mass": 0.26432,
+                "top10_mass": 0.57002,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.2603,
+                "H_norm": 0.7049,
+                "eff_rank": 26.06,
+                "eff_ratio": 0.2555,
+                "top1_mass": 0.2651,
+                "top10_mass": 0.55756,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.9214,
+                "H_norm": 0.8479,
+                "eff_rank": 50.47,
+                "eff_ratio": 0.4948,
+                "top1_mass": 0.10834,
+                "top10_mass": 0.43935,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.461,
+            "XGBoost": 0.461,
+            "LogReg": 0.6104
+          },
+          "time": 2.28
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 252,
+          "TabPFN": 0.539,
+          "attention": {
+            "all": {
+              "H_norm": 0.79911,
+              "eff_rank": 97.365,
+              "eff_ratio": 0.38636,
+              "top1_mass": 0.13599,
+              "top10_mass": 0.3445,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.8866
+            },
+            "middle": {
+              "H_norm": 0.75745
+            },
+            "deep": {
+              "H_norm": 0.75328
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.414,
+                "H_norm": 0.9791,
+                "eff_rank": 224.53,
+                "eff_ratio": 0.891,
+                "top1_mass": 0.01519,
+                "top10_mass": 0.09273,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.4091,
+                "H_norm": 0.9782,
+                "eff_rank": 223.43,
+                "eff_ratio": 0.8866,
+                "top1_mass": 0.00874,
+                "top10_mass": 0.07772,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.8444,
+                "H_norm": 0.8761,
+                "eff_rank": 127.03,
+                "eff_ratio": 0.5041,
+                "top1_mass": 0.08553,
+                "top10_mass": 0.21685,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.9426,
+                "H_norm": 0.713,
+                "eff_rank": 51.55,
+                "eff_ratio": 0.2046,
+                "top1_mass": 0.21217,
+                "top10_mass": 0.40673,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.4843,
+                "H_norm": 0.811,
+                "eff_rank": 88.61,
+                "eff_ratio": 0.3516,
+                "top1_mass": 0.13495,
+                "top10_mass": 0.35756,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 4.3039,
+                "H_norm": 0.7784,
+                "eff_rank": 73.99,
+                "eff_ratio": 0.2936,
+                "top1_mass": 0.17545,
+                "top10_mass": 0.39841,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.1262,
+                "H_norm": 0.7462,
+                "eff_rank": 61.95,
+                "eff_ratio": 0.2458,
+                "top1_mass": 0.16613,
+                "top10_mass": 0.44935,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.8385,
+                "H_norm": 0.6942,
+                "eff_rank": 46.46,
+                "eff_ratio": 0.1844,
+                "top1_mass": 0.20893,
+                "top10_mass": 0.49071,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.3334,
+                "H_norm": 0.7837,
+                "eff_rank": 76.21,
+                "eff_ratio": 0.3024,
+                "top1_mass": 0.14318,
+                "top10_mass": 0.3734,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.8443,
+                "H_norm": 0.6952,
+                "eff_rank": 46.73,
+                "eff_ratio": 0.1854,
+                "top1_mass": 0.1864,
+                "top10_mass": 0.46249,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.8867,
+                "H_norm": 0.7029,
+                "eff_rank": 48.75,
+                "eff_ratio": 0.1934,
+                "top1_mass": 0.21968,
+                "top10_mass": 0.46552,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 4.5965,
+                "H_norm": 0.8313,
+                "eff_rank": 99.14,
+                "eff_ratio": 0.3934,
+                "top1_mass": 0.07549,
+                "top10_mass": 0.34257,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.5,
+            "XGBoost": 0.5195,
+            "LogReg": 0.5714
+          },
+          "time": 4.83
+        },
+        {
+          "d": 1000,
+          "metric": "accuracy",
+          "C": 502,
+          "TabPFN": 0.5909,
+          "attention": {
+            "all": {
+              "H_norm": 0.81492,
+              "eff_rank": 188.80833,
+              "eff_ratio": 0.37611,
+              "top1_mass": 0.10314,
+              "top10_mass": 0.27444,
+              "C": 502
+            },
+            "shallow": {
+              "H_norm": 0.89665
+            },
+            "middle": {
+              "H_norm": 0.78155
+            },
+            "deep": {
+              "H_norm": 0.76655
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 6.1192,
+                "H_norm": 0.984,
+                "eff_rank": 454.52,
+                "eff_ratio": 0.9054,
+                "top1_mass": 0.00795,
+                "top10_mass": 0.051,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 6.1026,
+                "H_norm": 0.9813,
+                "eff_rank": 447.01,
+                "eff_ratio": 0.8905,
+                "top1_mass": 0.0044,
+                "top10_mass": 0.03983,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 5.4611,
+                "H_norm": 0.8782,
+                "eff_rank": 235.35,
+                "eff_ratio": 0.4688,
+                "top1_mass": 0.08197,
+                "top10_mass": 0.17712,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 4.6212,
+                "H_norm": 0.7431,
+                "eff_rank": 101.61,
+                "eff_ratio": 0.2024,
+                "top1_mass": 0.16684,
+                "top10_mass": 0.32893,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 5.2398,
+                "H_norm": 0.8426,
+                "eff_rank": 188.64,
+                "eff_ratio": 0.3758,
+                "top1_mass": 0.08855,
+                "top10_mass": 0.25706,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 4.983,
+                "H_norm": 0.8013,
+                "eff_rank": 145.91,
+                "eff_ratio": 0.2907,
+                "top1_mass": 0.12149,
+                "top10_mass": 0.32118,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.6352,
+                "H_norm": 0.7454,
+                "eff_rank": 103.04,
+                "eff_ratio": 0.2053,
+                "top1_mass": 0.14485,
+                "top10_mass": 0.38454,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 4.5825,
+                "H_norm": 0.7369,
+                "eff_rank": 97.76,
+                "eff_ratio": 0.1947,
+                "top1_mass": 0.15588,
+                "top10_mass": 0.3837,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.9349,
+                "H_norm": 0.7936,
+                "eff_rank": 139.06,
+                "eff_ratio": 0.277,
+                "top1_mass": 0.10271,
+                "top10_mass": 0.30682,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 4.4722,
+                "H_norm": 0.7192,
+                "eff_rank": 87.55,
+                "eff_ratio": 0.1744,
+                "top1_mass": 0.13194,
+                "top10_mass": 0.40091,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 4.4872,
+                "H_norm": 0.7216,
+                "eff_rank": 88.88,
+                "eff_ratio": 0.177,
+                "top1_mass": 0.17289,
+                "top10_mass": 0.37661,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 5.1726,
+                "H_norm": 0.8318,
+                "eff_rank": 176.37,
+                "eff_ratio": 0.3513,
+                "top1_mass": 0.0582,
+                "top10_mass": 0.2656,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.474,
+            "XGBoost": 0.4935,
+            "LogReg": 0.6623
+          },
+          "time": 9.18
+        },
+        {
+          "d": 2000,
+          "metric": "accuracy",
+          "C": 1002,
+          "TabPFN": 0.6234,
+          "attention": {
+            "all": {
+              "H_norm": 0.826,
+              "eff_rank": 368.13083,
+              "eff_ratio": 0.36738,
+              "top1_mass": 0.09863,
+              "top10_mass": 0.21104,
+              "C": 1002
+            },
+            "shallow": {
+              "H_norm": 0.90515
+            },
+            "middle": {
+              "H_norm": 0.79645
+            },
+            "deep": {
+              "H_norm": 0.7764
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 6.8193,
+                "H_norm": 0.9869,
+                "eff_rank": 915.37,
+                "eff_ratio": 0.9135,
+                "top1_mass": 0.00412,
+                "top10_mass": 0.02765,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 6.7958,
+                "H_norm": 0.9835,
+                "eff_rank": 894.13,
+                "eff_ratio": 0.8923,
+                "top1_mass": 0.00223,
+                "top10_mass": 0.02041,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 6.16,
+                "H_norm": 0.8915,
+                "eff_rank": 473.42,
+                "eff_ratio": 0.4725,
+                "top1_mass": 0.04898,
+                "top10_mass": 0.14328,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 5.2423,
+                "H_norm": 0.7587,
+                "eff_rank": 189.11,
+                "eff_ratio": 0.1887,
+                "top1_mass": 0.15038,
+                "top10_mass": 0.26888,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 5.9075,
+                "H_norm": 0.8549,
+                "eff_rank": 367.77,
+                "eff_ratio": 0.367,
+                "top1_mass": 0.07904,
+                "top10_mass": 0.19139,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 5.767,
+                "H_norm": 0.8346,
+                "eff_rank": 319.57,
+                "eff_ratio": 0.3189,
+                "top1_mass": 0.09016,
+                "top10_mass": 0.2236,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 5.0547,
+                "H_norm": 0.7315,
+                "eff_rank": 156.76,
+                "eff_ratio": 0.1564,
+                "top1_mass": 0.15617,
+                "top10_mass": 0.33955,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 5.2843,
+                "H_norm": 0.7648,
+                "eff_rank": 197.22,
+                "eff_ratio": 0.1968,
+                "top1_mass": 0.13949,
+                "top10_mass": 0.29555,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 5.502,
+                "H_norm": 0.7963,
+                "eff_rank": 245.18,
+                "eff_ratio": 0.2447,
+                "top1_mass": 0.13224,
+                "top10_mass": 0.2306,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 4.9152,
+                "H_norm": 0.7113,
+                "eff_rank": 136.34,
+                "eff_ratio": 0.1361,
+                "top1_mass": 0.18597,
+                "top10_mass": 0.30512,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 5.218,
+                "H_norm": 0.7552,
+                "eff_rank": 184.57,
+                "eff_ratio": 0.1842,
+                "top1_mass": 0.13027,
+                "top10_mass": 0.28286,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 5.8234,
+                "H_norm": 0.8428,
+                "eff_rank": 338.13,
+                "eff_ratio": 0.3375,
+                "top1_mass": 0.06452,
+                "top10_mass": 0.20363,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.4481,
+            "XGBoost": 0.526,
+            "LogReg": 0.6429
+          },
+          "time": 18.26
+        },
+        {
+          "d": 5000,
+          "metric": "accuracy",
+          "C": 2501,
+          "TabPFN": 0.6623,
+          "attention": {
+            "all": {
+              "H_norm": 0.87232,
+              "eff_rank": 1101.83917,
+              "eff_ratio": 0.44056,
+              "top1_mass": 0.04946,
+              "top10_mass": 0.13075,
+              "C": 2501
+            },
+            "shallow": {
+              "H_norm": 0.93152
+            },
+            "middle": {
+              "H_norm": 0.88917
+            },
+            "deep": {
+              "H_norm": 0.79625
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 7.7379,
+                "H_norm": 0.9889,
+                "eff_rank": 2293.62,
+                "eff_ratio": 0.9171,
+                "top1_mass": 0.00191,
+                "top10_mass": 0.01252,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 7.7053,
+                "H_norm": 0.9848,
+                "eff_rank": 2220.17,
+                "eff_ratio": 0.8877,
+                "top1_mass": 0.00099,
+                "top10_mass": 0.00871,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 7.0587,
+                "H_norm": 0.9021,
+                "eff_rank": 1162.88,
+                "eff_ratio": 0.465,
+                "top1_mass": 0.03479,
+                "top10_mass": 0.10144,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 6.6529,
+                "H_norm": 0.8503,
+                "eff_rank": 775.06,
+                "eff_ratio": 0.3099,
+                "top1_mass": 0.04563,
+                "top10_mass": 0.14087,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 7.4962,
+                "H_norm": 0.9581,
+                "eff_rank": 1801.27,
+                "eff_ratio": 0.7202,
+                "top1_mass": 0.00789,
+                "top10_mass": 0.03829,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 7.0121,
+                "H_norm": 0.8962,
+                "eff_rank": 1109.96,
+                "eff_ratio": 0.4438,
+                "top1_mass": 0.02579,
+                "top10_mass": 0.11125,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 7.0388,
+                "H_norm": 0.8996,
+                "eff_rank": 1139.99,
+                "eff_ratio": 0.4558,
+                "top1_mass": 0.02988,
+                "top10_mass": 0.11964,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 6.2814,
+                "H_norm": 0.8028,
+                "eff_rank": 534.51,
+                "eff_ratio": 0.2137,
+                "top1_mass": 0.07833,
+                "top10_mass": 0.21146,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 6.6658,
+                "H_norm": 0.8519,
+                "eff_rank": 785.08,
+                "eff_ratio": 0.3139,
+                "top1_mass": 0.04943,
+                "top10_mass": 0.13662,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 5.7468,
+                "H_norm": 0.7345,
+                "eff_rank": 313.19,
+                "eff_ratio": 0.1252,
+                "top1_mass": 0.15025,
+                "top10_mass": 0.27829,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 5.9585,
+                "H_norm": 0.7615,
+                "eff_rank": 387.03,
+                "eff_ratio": 0.1548,
+                "top1_mass": 0.10254,
+                "top10_mass": 0.224,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 6.5501,
+                "H_norm": 0.8371,
+                "eff_rank": 699.31,
+                "eff_ratio": 0.2796,
+                "top1_mass": 0.06613,
+                "top10_mass": 0.18588,
+                "C": 2501,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.461,
+            "XGBoost": 0.5714,
+            "LogReg": 0.6948
+          },
+          "time": 53.32
+        },
+        {
+          "d": 10000,
+          "metric": "accuracy",
+          "C": 5000,
+          "TabPFN": 0.6039,
+          "attention": {
+            "all": {
+              "H_norm": 0.88578,
+              "eff_rank": 2257.6275,
+              "eff_ratio": 0.45152,
+              "top1_mass": 0.03668,
+              "top10_mass": 0.09408,
+              "C": 5000
+            },
+            "shallow": {
+              "H_norm": 0.9373
+            },
+            "middle": {
+              "H_norm": 0.89912
+            },
+            "deep": {
+              "H_norm": 0.82093
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 8.4316,
+                "H_norm": 0.9899,
+                "eff_rank": 4589.77,
+                "eff_ratio": 0.918,
+                "top1_mass": 0.001,
+                "top10_mass": 0.00673,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 8.3977,
+                "H_norm": 0.986,
+                "eff_rank": 4436.72,
+                "eff_ratio": 0.8873,
+                "top1_mass": 0.00051,
+                "top10_mass": 0.00443,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 7.73,
+                "H_norm": 0.9076,
+                "eff_rank": 2275.64,
+                "eff_ratio": 0.4551,
+                "top1_mass": 0.02288,
+                "top10_mass": 0.08424,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 7.3735,
+                "H_norm": 0.8657,
+                "eff_rank": 1593.13,
+                "eff_ratio": 0.3186,
+                "top1_mass": 0.02245,
+                "top10_mass": 0.09377,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 8.2275,
+                "H_norm": 0.966,
+                "eff_rank": 3742.3,
+                "eff_ratio": 0.7485,
+                "top1_mass": 0.00382,
+                "top10_mass": 0.01919,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 7.8258,
+                "H_norm": 0.9188,
+                "eff_rank": 2504.41,
+                "eff_ratio": 0.5009,
+                "top1_mass": 0.01661,
+                "top10_mass": 0.07092,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 7.6551,
+                "H_norm": 0.8988,
+                "eff_rank": 2111.29,
+                "eff_ratio": 0.4223,
+                "top1_mass": 0.02459,
+                "top10_mass": 0.10266,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 6.9234,
+                "H_norm": 0.8129,
+                "eff_rank": 1015.78,
+                "eff_ratio": 0.2032,
+                "top1_mass": 0.06133,
+                "top10_mass": 0.17194,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 7.508,
+                "H_norm": 0.8815,
+                "eff_rank": 1822.53,
+                "eff_ratio": 0.3645,
+                "top1_mass": 0.02916,
+                "top10_mass": 0.07772,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 6.2778,
+                "H_norm": 0.7371,
+                "eff_rank": 532.6,
+                "eff_ratio": 0.1065,
+                "top1_mass": 0.15799,
+                "top10_mass": 0.22778,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 6.8598,
+                "H_norm": 0.8054,
+                "eff_rank": 953.19,
+                "eff_ratio": 0.1906,
+                "top1_mass": 0.05437,
+                "top10_mass": 0.13621,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 7.3226,
+                "H_norm": 0.8597,
+                "eff_rank": 1514.17,
+                "eff_ratio": 0.3028,
+                "top1_mass": 0.0454,
+                "top10_mass": 0.13331,
+                "C": 5000,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.4805,
+            "XGBoost": 0.5649,
+            "LogReg": 0.7078
+          },
+          "time": 118.33
+        }
+      ]
+    },
+    "gisette": {
+      "dataset": "gisette",
+      "task": "class",
+      "n_train": 600,
+      "n_test": 200,
+      "metric": "accuracy",
+      "records": [
+        {
+          "d": 50,
+          "metric": "accuracy",
+          "C": 25,
+          "TabPFN": 0.82,
+          "attention": {
+            "all": {
+              "H_norm": 0.70859,
+              "eff_rank": 10.585,
+              "eff_ratio": 0.42341,
+              "top1_mass": 0.31812,
+              "top10_mass": 0.79278,
+              "C": 25
+            },
+            "shallow": {
+              "H_norm": 0.81915
+            },
+            "middle": {
+              "H_norm": 0.67403
+            },
+            "deep": {
+              "H_norm": 0.6326
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 2.9863,
+                "H_norm": 0.9278,
+                "eff_rank": 19.81,
+                "eff_ratio": 0.7925,
+                "top1_mass": 0.12121,
+                "top10_mass": 0.57011,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 2.9684,
+                "H_norm": 0.9222,
+                "eff_rank": 19.46,
+                "eff_ratio": 0.7785,
+                "top1_mass": 0.08898,
+                "top10_mass": 0.63085,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 2.6098,
+                "H_norm": 0.8108,
+                "eff_rank": 13.6,
+                "eff_ratio": 0.5438,
+                "top1_mass": 0.20491,
+                "top10_mass": 0.69694,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 1.9821,
+                "H_norm": 0.6158,
+                "eff_rank": 7.26,
+                "eff_ratio": 0.2903,
+                "top1_mass": 0.40534,
+                "top10_mass": 0.77349,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 1.9788,
+                "H_norm": 0.6148,
+                "eff_rank": 7.23,
+                "eff_ratio": 0.2894,
+                "top1_mass": 0.4322,
+                "top10_mass": 0.82184,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.0705,
+                "H_norm": 0.6432,
+                "eff_rank": 7.93,
+                "eff_ratio": 0.3171,
+                "top1_mass": 0.39354,
+                "top10_mass": 0.84899,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.4687,
+                "H_norm": 0.7669,
+                "eff_rank": 11.81,
+                "eff_ratio": 0.4723,
+                "top1_mass": 0.28171,
+                "top10_mass": 0.78182,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.1604,
+                "H_norm": 0.6712,
+                "eff_rank": 8.67,
+                "eff_ratio": 0.347,
+                "top1_mass": 0.36491,
+                "top10_mass": 0.8248,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.235,
+                "H_norm": 0.6943,
+                "eff_rank": 9.35,
+                "eff_ratio": 0.3739,
+                "top1_mass": 0.3503,
+                "top10_mass": 0.84202,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 1.815,
+                "H_norm": 0.5639,
+                "eff_rank": 6.14,
+                "eff_ratio": 0.2456,
+                "top1_mass": 0.42358,
+                "top10_mass": 0.91975,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 1.8632,
+                "H_norm": 0.5789,
+                "eff_rank": 6.44,
+                "eff_ratio": 0.2578,
+                "top1_mass": 0.44992,
+                "top10_mass": 0.89825,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 2.2318,
+                "H_norm": 0.6933,
+                "eff_rank": 9.32,
+                "eff_ratio": 0.3727,
+                "top1_mass": 0.30082,
+                "top10_mass": 0.90453,
+                "C": 25,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.83,
+            "XGBoost": 0.815,
+            "LogReg": 0.83
+          },
+          "time": 0.68
+        },
+        {
+          "d": 100,
+          "metric": "accuracy",
+          "C": 48,
+          "TabPFN": 0.84,
+          "attention": {
+            "all": {
+              "H_norm": 0.70162,
+              "eff_rank": 17.36917,
+              "eff_ratio": 0.36186,
+              "top1_mass": 0.27169,
+              "top10_mass": 0.66717,
+              "C": 48
+            },
+            "shallow": {
+              "H_norm": 0.8376
+            },
+            "middle": {
+              "H_norm": 0.64187
+            },
+            "deep": {
+              "H_norm": 0.62538
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.7114,
+                "H_norm": 0.9587,
+                "eff_rank": 40.91,
+                "eff_ratio": 0.8523,
+                "top1_mass": 0.06506,
+                "top10_mass": 0.33933,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.6479,
+                "H_norm": 0.9423,
+                "eff_rank": 38.4,
+                "eff_ratio": 0.7999,
+                "top1_mass": 0.04587,
+                "top10_mass": 0.36144,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.1116,
+                "H_norm": 0.8038,
+                "eff_rank": 22.46,
+                "eff_ratio": 0.4678,
+                "top1_mass": 0.1785,
+                "top10_mass": 0.51335,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 2.4993,
+                "H_norm": 0.6456,
+                "eff_rank": 12.17,
+                "eff_ratio": 0.2536,
+                "top1_mass": 0.32866,
+                "top10_mass": 0.63033,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 2.4186,
+                "H_norm": 0.6248,
+                "eff_rank": 11.23,
+                "eff_ratio": 0.234,
+                "top1_mass": 0.36827,
+                "top10_mass": 0.7261,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.2574,
+                "H_norm": 0.5831,
+                "eff_rank": 9.56,
+                "eff_ratio": 0.1991,
+                "top1_mass": 0.39742,
+                "top10_mass": 0.78895,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.6243,
+                "H_norm": 0.6779,
+                "eff_rank": 13.79,
+                "eff_ratio": 0.2874,
+                "top1_mass": 0.33288,
+                "top10_mass": 0.71409,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.6391,
+                "H_norm": 0.6817,
+                "eff_rank": 14.0,
+                "eff_ratio": 0.2917,
+                "top1_mass": 0.29774,
+                "top10_mass": 0.70218,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.6518,
+                "H_norm": 0.685,
+                "eff_rank": 14.18,
+                "eff_ratio": 0.2954,
+                "top1_mass": 0.27652,
+                "top10_mass": 0.75035,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.1797,
+                "H_norm": 0.5631,
+                "eff_rank": 8.84,
+                "eff_ratio": 0.1842,
+                "top1_mass": 0.35646,
+                "top10_mass": 0.8234,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.2731,
+                "H_norm": 0.5872,
+                "eff_rank": 9.71,
+                "eff_ratio": 0.2023,
+                "top1_mass": 0.37769,
+                "top10_mass": 0.82108,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 2.5789,
+                "H_norm": 0.6662,
+                "eff_rank": 13.18,
+                "eff_ratio": 0.2746,
+                "top1_mass": 0.23523,
+                "top10_mass": 0.83541,
+                "C": 48,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.865,
+            "XGBoost": 0.85,
+            "LogReg": 0.835
+          },
+          "time": 0.77
+        },
+        {
+          "d": 200,
+          "metric": "accuracy",
+          "C": 98,
+          "TabPFN": 0.86,
+          "attention": {
+            "all": {
+              "H_norm": 0.72454,
+              "eff_rank": 33.27833,
+              "eff_ratio": 0.33958,
+              "top1_mass": 0.2201,
+              "top10_mass": 0.53042,
+              "C": 98
+            },
+            "shallow": {
+              "H_norm": 0.85545
+            },
+            "middle": {
+              "H_norm": 0.64692
+            },
+            "deep": {
+              "H_norm": 0.67125
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 4.4302,
+                "H_norm": 0.9663,
+                "eff_rank": 83.95,
+                "eff_ratio": 0.8567,
+                "top1_mass": 0.04257,
+                "top10_mass": 0.20707,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 4.3766,
+                "H_norm": 0.9546,
+                "eff_rank": 79.57,
+                "eff_ratio": 0.8119,
+                "top1_mass": 0.02292,
+                "top10_mass": 0.19194,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.8361,
+                "H_norm": 0.8367,
+                "eff_rank": 46.34,
+                "eff_ratio": 0.4729,
+                "top1_mass": 0.10973,
+                "top10_mass": 0.35066,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.0454,
+                "H_norm": 0.6642,
+                "eff_rank": 21.02,
+                "eff_ratio": 0.2145,
+                "top1_mass": 0.29686,
+                "top10_mass": 0.51337,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 2.986,
+                "H_norm": 0.6513,
+                "eff_rank": 19.81,
+                "eff_ratio": 0.2021,
+                "top1_mass": 0.28904,
+                "top10_mass": 0.6431,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.7761,
+                "H_norm": 0.6055,
+                "eff_rank": 16.06,
+                "eff_ratio": 0.1638,
+                "top1_mass": 0.30907,
+                "top10_mass": 0.69268,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.883,
+                "H_norm": 0.6288,
+                "eff_rank": 17.87,
+                "eff_ratio": 0.1823,
+                "top1_mass": 0.32823,
+                "top10_mass": 0.67097,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.2191,
+                "H_norm": 0.7021,
+                "eff_rank": 25.01,
+                "eff_ratio": 0.2552,
+                "top1_mass": 0.25865,
+                "top10_mass": 0.56226,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 3.3243,
+                "H_norm": 0.725,
+                "eff_rank": 27.78,
+                "eff_ratio": 0.2835,
+                "top1_mass": 0.22734,
+                "top10_mass": 0.57012,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.8317,
+                "H_norm": 0.6176,
+                "eff_rank": 16.97,
+                "eff_ratio": 0.1732,
+                "top1_mass": 0.27426,
+                "top10_mass": 0.67276,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.8112,
+                "H_norm": 0.6131,
+                "eff_rank": 16.63,
+                "eff_ratio": 0.1697,
+                "top1_mass": 0.32469,
+                "top10_mass": 0.6729,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.3438,
+                "H_norm": 0.7293,
+                "eff_rank": 28.33,
+                "eff_ratio": 0.2891,
+                "top1_mass": 0.1579,
+                "top10_mass": 0.61717,
+                "C": 98,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.86,
+            "XGBoost": 0.89,
+            "LogReg": 0.855
+          },
+          "time": 1.15
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 238,
+          "TabPFN": 0.87,
+          "attention": {
+            "all": {
+              "H_norm": 0.74112,
+              "eff_rank": 73.44667,
+              "eff_ratio": 0.30859,
+              "top1_mass": 0.17424,
+              "top10_mass": 0.41567,
+              "C": 238
+            },
+            "shallow": {
+              "H_norm": 0.86563
+            },
+            "middle": {
+              "H_norm": 0.66515
+            },
+            "deep": {
+              "H_norm": 0.69258
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.3073,
+                "H_norm": 0.9699,
+                "eff_rank": 201.81,
+                "eff_ratio": 0.848,
+                "top1_mass": 0.02732,
+                "top10_mass": 0.11306,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.2725,
+                "H_norm": 0.9635,
+                "eff_rank": 194.91,
+                "eff_ratio": 0.8189,
+                "top1_mass": 0.0094,
+                "top10_mass": 0.08329,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.5715,
+                "H_norm": 0.8354,
+                "eff_rank": 96.69,
+                "eff_ratio": 0.4063,
+                "top1_mass": 0.11614,
+                "top10_mass": 0.24344,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.7961,
+                "H_norm": 0.6937,
+                "eff_rank": 44.53,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.24013,
+                "top10_mass": 0.41253,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 3.7454,
+                "H_norm": 0.6844,
+                "eff_rank": 42.33,
+                "eff_ratio": 0.1778,
+                "top1_mass": 0.19499,
+                "top10_mass": 0.53109,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.2868,
+                "H_norm": 0.6006,
+                "eff_rank": 26.76,
+                "eff_ratio": 0.1124,
+                "top1_mass": 0.28503,
+                "top10_mass": 0.61536,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 3.6363,
+                "H_norm": 0.6645,
+                "eff_rank": 37.95,
+                "eff_ratio": 0.1595,
+                "top1_mass": 0.23199,
+                "top10_mass": 0.56335,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.8915,
+                "H_norm": 0.7111,
+                "eff_rank": 48.99,
+                "eff_ratio": 0.2058,
+                "top1_mass": 0.20331,
+                "top10_mass": 0.4731,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.1397,
+                "H_norm": 0.7565,
+                "eff_rank": 62.79,
+                "eff_ratio": 0.2638,
+                "top1_mass": 0.14557,
+                "top10_mass": 0.42033,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.4176,
+                "H_norm": 0.6245,
+                "eff_rank": 30.5,
+                "eff_ratio": 0.1281,
+                "top1_mass": 0.25497,
+                "top10_mass": 0.54445,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.4819,
+                "H_norm": 0.6363,
+                "eff_rank": 32.52,
+                "eff_ratio": 0.1366,
+                "top1_mass": 0.25696,
+                "top10_mass": 0.5423,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 4.1204,
+                "H_norm": 0.753,
+                "eff_rank": 61.58,
+                "eff_ratio": 0.2588,
+                "top1_mass": 0.12503,
+                "top10_mass": 0.4457,
+                "C": 238,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.9,
+            "XGBoost": 0.91,
+            "LogReg": 0.905
+          },
+          "time": 2.29
+        },
+        {
+          "d": 1000,
+          "metric": "accuracy",
+          "C": 464,
+          "TabPFN": 0.925,
+          "attention": {
+            "all": {
+              "H_norm": 0.75399,
+              "eff_rank": 135.29167,
+              "eff_ratio": 0.29159,
+              "top1_mass": 0.14819,
+              "top10_mass": 0.34657,
+              "C": 464
+            },
+            "shallow": {
+              "H_norm": 0.8682
+            },
+            "middle": {
+              "H_norm": 0.69103
+            },
+            "deep": {
+              "H_norm": 0.70275
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.9848,
+                "H_norm": 0.9747,
+                "eff_rank": 397.35,
+                "eff_ratio": 0.8564,
+                "top1_mass": 0.01973,
+                "top10_mass": 0.0693,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.9507,
+                "H_norm": 0.9692,
+                "eff_rank": 384.03,
+                "eff_ratio": 0.8277,
+                "top1_mass": 0.00529,
+                "top10_mass": 0.04394,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 5.0677,
+                "H_norm": 0.8254,
+                "eff_rank": 158.8,
+                "eff_ratio": 0.3423,
+                "top1_mass": 0.13016,
+                "top10_mass": 0.20623,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 4.3196,
+                "H_norm": 0.7035,
+                "eff_rank": 75.16,
+                "eff_ratio": 0.162,
+                "top1_mass": 0.22891,
+                "top10_mass": 0.36225,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.2619,
+                "H_norm": 0.6941,
+                "eff_rank": 70.95,
+                "eff_ratio": 0.1529,
+                "top1_mass": 0.16608,
+                "top10_mass": 0.45642,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.9358,
+                "H_norm": 0.641,
+                "eff_rank": 51.21,
+                "eff_ratio": 0.1104,
+                "top1_mass": 0.20015,
+                "top10_mass": 0.51174,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.2212,
+                "H_norm": 0.6875,
+                "eff_rank": 68.11,
+                "eff_ratio": 0.1468,
+                "top1_mass": 0.18211,
+                "top10_mass": 0.47638,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 4.5525,
+                "H_norm": 0.7415,
+                "eff_rank": 94.87,
+                "eff_ratio": 0.2045,
+                "top1_mass": 0.16333,
+                "top10_mass": 0.38957,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.6381,
+                "H_norm": 0.7554,
+                "eff_rank": 103.35,
+                "eff_ratio": 0.2227,
+                "top1_mass": 0.14182,
+                "top10_mass": 0.35271,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.9341,
+                "H_norm": 0.6407,
+                "eff_rank": 51.12,
+                "eff_ratio": 0.1102,
+                "top1_mass": 0.20533,
+                "top10_mass": 0.48249,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.9126,
+                "H_norm": 0.6372,
+                "eff_rank": 50.03,
+                "eff_ratio": 0.1078,
+                "top1_mass": 0.24497,
+                "top10_mass": 0.46585,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 4.775,
+                "H_norm": 0.7777,
+                "eff_rank": 118.52,
+                "eff_ratio": 0.2554,
+                "top1_mass": 0.09046,
+                "top10_mass": 0.34198,
+                "C": 464,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.93,
+            "XGBoost": 0.93,
+            "LogReg": 0.935
+          },
+          "time": 4.13
+        },
+        {
+          "d": 2000,
+          "metric": "accuracy",
+          "C": 926,
+          "TabPFN": 0.95,
+          "attention": {
+            "all": {
+              "H_norm": 0.7669,
+              "eff_rank": 261.12167,
+              "eff_ratio": 0.28199,
+              "top1_mass": 0.12337,
+              "top10_mass": 0.28734,
+              "C": 926
+            },
+            "shallow": {
+              "H_norm": 0.877
+            },
+            "middle": {
+              "H_norm": 0.7009
+            },
+            "deep": {
+              "H_norm": 0.7228
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 6.6883,
+                "H_norm": 0.9791,
+                "eff_rank": 802.96,
+                "eff_ratio": 0.8671,
+                "top1_mass": 0.01236,
+                "top10_mass": 0.04213,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 6.6455,
+                "H_norm": 0.9729,
+                "eff_rank": 769.28,
+                "eff_ratio": 0.8308,
+                "top1_mass": 0.00251,
+                "top10_mass": 0.02261,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 5.7651,
+                "H_norm": 0.844,
+                "eff_rank": 318.96,
+                "eff_ratio": 0.3445,
+                "top1_mass": 0.07487,
+                "top10_mass": 0.18568,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 4.8637,
+                "H_norm": 0.712,
+                "eff_rank": 129.51,
+                "eff_ratio": 0.1399,
+                "top1_mass": 0.21396,
+                "top10_mass": 0.32216,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.9159,
+                "H_norm": 0.7197,
+                "eff_rank": 136.44,
+                "eff_ratio": 0.1473,
+                "top1_mass": 0.13565,
+                "top10_mass": 0.36194,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 4.4169,
+                "H_norm": 0.6466,
+                "eff_rank": 82.84,
+                "eff_ratio": 0.0895,
+                "top1_mass": 0.19124,
+                "top10_mass": 0.44705,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.6636,
+                "H_norm": 0.6827,
+                "eff_rank": 106.02,
+                "eff_ratio": 0.1145,
+                "top1_mass": 0.18053,
+                "top10_mass": 0.42066,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 5.1547,
+                "H_norm": 0.7546,
+                "eff_rank": 173.25,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.12802,
+                "top10_mass": 0.32956,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 5.3173,
+                "H_norm": 0.7784,
+                "eff_rank": 203.84,
+                "eff_ratio": 0.2201,
+                "top1_mass": 0.09446,
+                "top10_mass": 0.27314,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 4.3765,
+                "H_norm": 0.6407,
+                "eff_rank": 79.56,
+                "eff_ratio": 0.0859,
+                "top1_mass": 0.18894,
+                "top10_mass": 0.41277,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 4.6218,
+                "H_norm": 0.6766,
+                "eff_rank": 101.68,
+                "eff_ratio": 0.1098,
+                "top1_mass": 0.18673,
+                "top10_mass": 0.36636,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 5.4343,
+                "H_norm": 0.7955,
+                "eff_rank": 229.12,
+                "eff_ratio": 0.2474,
+                "top1_mass": 0.07118,
+                "top10_mass": 0.26397,
+                "C": 926,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.91,
+            "XGBoost": 0.955,
+            "LogReg": 0.95
+          },
+          "time": 8.66
+        },
+        {
+          "d": 5000,
+          "metric": "accuracy",
+          "C": 2312,
+          "TabPFN": 0.925,
+          "attention": {
+            "all": {
+              "H_norm": 0.82279,
+              "eff_rank": 749.51917,
+              "eff_ratio": 0.32417,
+              "top1_mass": 0.06858,
+              "top10_mass": 0.17223,
+              "C": 2312
+            },
+            "shallow": {
+              "H_norm": 0.90695
+            },
+            "middle": {
+              "H_norm": 0.78065
+            },
+            "deep": {
+              "H_norm": 0.78077
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 7.6066,
+                "H_norm": 0.982,
+                "eff_rank": 2011.5,
+                "eff_ratio": 0.87,
+                "top1_mass": 0.00841,
+                "top10_mass": 0.02398,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 7.5638,
+                "H_norm": 0.9765,
+                "eff_rank": 1927.13,
+                "eff_ratio": 0.8335,
+                "top1_mass": 0.00104,
+                "top10_mass": 0.00938,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 6.5582,
+                "H_norm": 0.8467,
+                "eff_rank": 705.02,
+                "eff_ratio": 0.3049,
+                "top1_mass": 0.08751,
+                "top10_mass": 0.16155,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 6.3715,
+                "H_norm": 0.8226,
+                "eff_rank": 584.96,
+                "eff_ratio": 0.253,
+                "top1_mass": 0.10737,
+                "top10_mass": 0.1924,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 6.5987,
+                "H_norm": 0.8519,
+                "eff_rank": 734.12,
+                "eff_ratio": 0.3175,
+                "top1_mass": 0.04273,
+                "top10_mass": 0.1526,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 5.9795,
+                "H_norm": 0.772,
+                "eff_rank": 395.23,
+                "eff_ratio": 0.1709,
+                "top1_mass": 0.04093,
+                "top10_mass": 0.21924,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 5.6723,
+                "H_norm": 0.7323,
+                "eff_rank": 290.69,
+                "eff_ratio": 0.1257,
+                "top1_mass": 0.08454,
+                "top10_mass": 0.2882,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 5.9367,
+                "H_norm": 0.7664,
+                "eff_rank": 378.69,
+                "eff_ratio": 0.1638,
+                "top1_mass": 0.08846,
+                "top10_mass": 0.26266,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 6.4392,
+                "H_norm": 0.8313,
+                "eff_rank": 625.92,
+                "eff_ratio": 0.2707,
+                "top1_mass": 0.04251,
+                "top10_mass": 0.13343,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 5.2312,
+                "H_norm": 0.6754,
+                "eff_rank": 187.02,
+                "eff_ratio": 0.0809,
+                "top1_mass": 0.18364,
+                "top10_mass": 0.29554,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 5.8109,
+                "H_norm": 0.7502,
+                "eff_rank": 333.93,
+                "eff_ratio": 0.1444,
+                "top1_mass": 0.10789,
+                "top10_mass": 0.21273,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 6.7093,
+                "H_norm": 0.8662,
+                "eff_rank": 820.02,
+                "eff_ratio": 0.3547,
+                "top1_mass": 0.02791,
+                "top10_mass": 0.11503,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.895,
+            "XGBoost": 0.94,
+            "LogReg": 0.955
+          },
+          "time": 27.41
+        },
+        {
+          "d": 5000,
+          "metric": "accuracy",
+          "C": 2312,
+          "TabPFN": 0.925,
+          "attention": {
+            "all": {
+              "H_norm": 0.82279,
+              "eff_rank": 749.51917,
+              "eff_ratio": 0.32417,
+              "top1_mass": 0.06858,
+              "top10_mass": 0.17223,
+              "C": 2312
+            },
+            "shallow": {
+              "H_norm": 0.90695
+            },
+            "middle": {
+              "H_norm": 0.78065
+            },
+            "deep": {
+              "H_norm": 0.78077
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 7.6066,
+                "H_norm": 0.982,
+                "eff_rank": 2011.5,
+                "eff_ratio": 0.87,
+                "top1_mass": 0.00841,
+                "top10_mass": 0.02398,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 7.5638,
+                "H_norm": 0.9765,
+                "eff_rank": 1927.13,
+                "eff_ratio": 0.8335,
+                "top1_mass": 0.00104,
+                "top10_mass": 0.00938,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 6.5582,
+                "H_norm": 0.8467,
+                "eff_rank": 705.02,
+                "eff_ratio": 0.3049,
+                "top1_mass": 0.08751,
+                "top10_mass": 0.16155,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 6.3715,
+                "H_norm": 0.8226,
+                "eff_rank": 584.96,
+                "eff_ratio": 0.253,
+                "top1_mass": 0.10737,
+                "top10_mass": 0.1924,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 6.5987,
+                "H_norm": 0.8519,
+                "eff_rank": 734.12,
+                "eff_ratio": 0.3175,
+                "top1_mass": 0.04273,
+                "top10_mass": 0.1526,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 5.9795,
+                "H_norm": 0.772,
+                "eff_rank": 395.23,
+                "eff_ratio": 0.1709,
+                "top1_mass": 0.04093,
+                "top10_mass": 0.21924,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 5.6723,
+                "H_norm": 0.7323,
+                "eff_rank": 290.69,
+                "eff_ratio": 0.1257,
+                "top1_mass": 0.08454,
+                "top10_mass": 0.2882,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 5.9367,
+                "H_norm": 0.7664,
+                "eff_rank": 378.69,
+                "eff_ratio": 0.1638,
+                "top1_mass": 0.08846,
+                "top10_mass": 0.26266,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 6.4392,
+                "H_norm": 0.8313,
+                "eff_rank": 625.92,
+                "eff_ratio": 0.2707,
+                "top1_mass": 0.04251,
+                "top10_mass": 0.13343,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 5.2312,
+                "H_norm": 0.6754,
+                "eff_rank": 187.02,
+                "eff_ratio": 0.0809,
+                "top1_mass": 0.18364,
+                "top10_mass": 0.29554,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 5.8109,
+                "H_norm": 0.7502,
+                "eff_rank": 333.93,
+                "eff_ratio": 0.1444,
+                "top1_mass": 0.10789,
+                "top10_mass": 0.21273,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 6.7093,
+                "H_norm": 0.8662,
+                "eff_rank": 820.02,
+                "eff_ratio": 0.3547,
+                "top1_mass": 0.02791,
+                "top10_mass": 0.11503,
+                "C": 2312,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.895,
+            "XGBoost": 0.94,
+            "LogReg": 0.955
+          },
+          "time": 28.27
+        }
+      ]
+    },
+    "madelon": {
+      "dataset": "madelon",
+      "task": "class",
+      "n_train": 600,
+      "n_test": 200,
+      "metric": "accuracy",
+      "records": [
+        {
+          "d": 50,
+          "metric": "accuracy",
+          "C": 27,
+          "TabPFN": 0.555,
+          "attention": {
+            "all": {
+              "H_norm": 0.70542,
+              "eff_rank": 11.41417,
+              "eff_ratio": 0.42277,
+              "top1_mass": 0.33067,
+              "top10_mass": 0.76209,
+              "C": 27
+            },
+            "shallow": {
+              "H_norm": 0.81795
+            },
+            "middle": {
+              "H_norm": 0.69845
+            },
+            "deep": {
+              "H_norm": 0.59985
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.1072,
+                "H_norm": 0.9428,
+                "eff_rank": 22.36,
+                "eff_ratio": 0.8281,
+                "top1_mass": 0.09623,
+                "top10_mass": 0.53299,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.0847,
+                "H_norm": 0.936,
+                "eff_rank": 21.86,
+                "eff_ratio": 0.8097,
+                "top1_mass": 0.08333,
+                "top10_mass": 0.59454,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 2.7048,
+                "H_norm": 0.8207,
+                "eff_rank": 14.95,
+                "eff_ratio": 0.5537,
+                "top1_mass": 0.2108,
+                "top10_mass": 0.63135,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 1.8861,
+                "H_norm": 0.5723,
+                "eff_rank": 6.59,
+                "eff_ratio": 0.2442,
+                "top1_mass": 0.43706,
+                "top10_mass": 0.78871,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 2.6489,
+                "H_norm": 0.8037,
+                "eff_rank": 14.14,
+                "eff_ratio": 0.5237,
+                "top1_mass": 0.2567,
+                "top10_mass": 0.72212,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.0606,
+                "H_norm": 0.6252,
+                "eff_rank": 7.85,
+                "eff_ratio": 0.2908,
+                "top1_mass": 0.42844,
+                "top10_mass": 0.81839,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.4115,
+                "H_norm": 0.7317,
+                "eff_rank": 11.15,
+                "eff_ratio": 0.413,
+                "top1_mass": 0.32586,
+                "top10_mass": 0.78653,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.0871,
+                "H_norm": 0.6332,
+                "eff_rank": 8.06,
+                "eff_ratio": 0.2986,
+                "top1_mass": 0.39855,
+                "top10_mass": 0.82449,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.3088,
+                "H_norm": 0.7005,
+                "eff_rank": 10.06,
+                "eff_ratio": 0.3727,
+                "top1_mass": 0.35316,
+                "top10_mass": 0.80918,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 1.6525,
+                "H_norm": 0.5014,
+                "eff_rank": 5.22,
+                "eff_ratio": 0.1933,
+                "top1_mass": 0.51909,
+                "top10_mass": 0.85405,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.1903,
+                "H_norm": 0.6646,
+                "eff_rank": 8.94,
+                "eff_ratio": 0.331,
+                "top1_mass": 0.38824,
+                "top10_mass": 0.83133,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 1.7564,
+                "H_norm": 0.5329,
+                "eff_rank": 5.79,
+                "eff_ratio": 0.2145,
+                "top1_mass": 0.47063,
+                "top10_mass": 0.95143,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.535,
+            "XGBoost": 0.54,
+            "LogReg": 0.515
+          },
+          "time": 0.69
+        },
+        {
+          "d": 100,
+          "metric": "accuracy",
+          "C": 52,
+          "TabPFN": 0.635,
+          "attention": {
+            "all": {
+              "H_norm": 0.71673,
+              "eff_rank": 19.99833,
+              "eff_ratio": 0.38455,
+              "top1_mass": 0.26883,
+              "top10_mass": 0.63335,
+              "C": 52
+            },
+            "shallow": {
+              "H_norm": 0.8392
+            },
+            "middle": {
+              "H_norm": 0.71355
+            },
+            "deep": {
+              "H_norm": 0.59742
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.8118,
+                "H_norm": 0.9647,
+                "eff_rank": 45.23,
+                "eff_ratio": 0.8698,
+                "top1_mass": 0.05409,
+                "top10_mass": 0.31477,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.7731,
+                "H_norm": 0.9549,
+                "eff_rank": 43.51,
+                "eff_ratio": 0.8368,
+                "top1_mass": 0.04249,
+                "top10_mass": 0.34778,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.321,
+                "H_norm": 0.8405,
+                "eff_rank": 27.69,
+                "eff_ratio": 0.5325,
+                "top1_mass": 0.15523,
+                "top10_mass": 0.44049,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 2.3577,
+                "H_norm": 0.5967,
+                "eff_rank": 10.57,
+                "eff_ratio": 0.2032,
+                "top1_mass": 0.37955,
+                "top10_mass": 0.6867,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 3.1695,
+                "H_norm": 0.8022,
+                "eff_rank": 23.8,
+                "eff_ratio": 0.4576,
+                "top1_mass": 0.22263,
+                "top10_mass": 0.57461,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.5907,
+                "H_norm": 0.6557,
+                "eff_rank": 13.34,
+                "eff_ratio": 0.2565,
+                "top1_mass": 0.34336,
+                "top10_mass": 0.7198,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.8447,
+                "H_norm": 0.7199,
+                "eff_rank": 17.2,
+                "eff_ratio": 0.3307,
+                "top1_mass": 0.29576,
+                "top10_mass": 0.66707,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.6728,
+                "H_norm": 0.6764,
+                "eff_rank": 14.48,
+                "eff_ratio": 0.2785,
+                "top1_mass": 0.31228,
+                "top10_mass": 0.68778,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.7112,
+                "H_norm": 0.6862,
+                "eff_rank": 15.05,
+                "eff_ratio": 0.2894,
+                "top1_mass": 0.32035,
+                "top10_mass": 0.70886,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.0524,
+                "H_norm": 0.5194,
+                "eff_rank": 7.79,
+                "eff_ratio": 0.1497,
+                "top1_mass": 0.4425,
+                "top10_mass": 0.78591,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.5734,
+                "H_norm": 0.6513,
+                "eff_rank": 13.11,
+                "eff_ratio": 0.2521,
+                "top1_mass": 0.33936,
+                "top10_mass": 0.74251,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 2.1051,
+                "H_norm": 0.5328,
+                "eff_rank": 8.21,
+                "eff_ratio": 0.1578,
+                "top1_mass": 0.31832,
+                "top10_mass": 0.92388,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.57,
+            "XGBoost": 0.55,
+            "LogReg": 0.5
+          },
+          "time": 0.84
+        },
+        {
+          "d": 200,
+          "metric": "accuracy",
+          "C": 102,
+          "TabPFN": 0.75,
+          "attention": {
+            "all": {
+              "H_norm": 0.72659,
+              "eff_rank": 35.80417,
+              "eff_ratio": 0.35102,
+              "top1_mass": 0.22862,
+              "top10_mass": 0.53345,
+              "C": 102
+            },
+            "shallow": {
+              "H_norm": 0.8515
+            },
+            "middle": {
+              "H_norm": 0.7037
+            },
+            "deep": {
+              "H_norm": 0.62457
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 4.4856,
+                "H_norm": 0.9699,
+                "eff_rank": 88.73,
+                "eff_ratio": 0.8699,
+                "top1_mass": 0.0353,
+                "top10_mass": 0.19789,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 4.4587,
+                "H_norm": 0.964,
+                "eff_rank": 86.37,
+                "eff_ratio": 0.8468,
+                "top1_mass": 0.02179,
+                "top10_mass": 0.19052,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.9252,
+                "H_norm": 0.8487,
+                "eff_rank": 50.66,
+                "eff_ratio": 0.4967,
+                "top1_mass": 0.12811,
+                "top10_mass": 0.31934,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 2.8831,
+                "H_norm": 0.6234,
+                "eff_rank": 17.87,
+                "eff_ratio": 0.1752,
+                "top1_mass": 0.3221,
+                "top10_mass": 0.58523,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 3.7,
+                "H_norm": 0.8,
+                "eff_rank": 40.45,
+                "eff_ratio": 0.3965,
+                "top1_mass": 0.1903,
+                "top10_mass": 0.47736,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.8886,
+                "H_norm": 0.6246,
+                "eff_rank": 17.97,
+                "eff_ratio": 0.1762,
+                "top1_mass": 0.32833,
+                "top10_mass": 0.65071,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 3.4065,
+                "H_norm": 0.7365,
+                "eff_rank": 30.16,
+                "eff_ratio": 0.2957,
+                "top1_mass": 0.22537,
+                "top10_mass": 0.56652,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.0234,
+                "H_norm": 0.6537,
+                "eff_rank": 20.56,
+                "eff_ratio": 0.2016,
+                "top1_mass": 0.31553,
+                "top10_mass": 0.59996,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 3.4017,
+                "H_norm": 0.7355,
+                "eff_rank": 30.02,
+                "eff_ratio": 0.2943,
+                "top1_mass": 0.22644,
+                "top10_mass": 0.58868,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.5234,
+                "H_norm": 0.5456,
+                "eff_rank": 12.47,
+                "eff_ratio": 0.1223,
+                "top1_mass": 0.39478,
+                "top10_mass": 0.7189,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.0592,
+                "H_norm": 0.6614,
+                "eff_rank": 21.31,
+                "eff_ratio": 0.2089,
+                "top1_mass": 0.28583,
+                "top10_mass": 0.65348,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 2.5707,
+                "H_norm": 0.5558,
+                "eff_rank": 13.08,
+                "eff_ratio": 0.1282,
+                "top1_mass": 0.26953,
+                "top10_mass": 0.85283,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.57,
+            "XGBoost": 0.59,
+            "LogReg": 0.595
+          },
+          "time": 1.23
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 252,
+          "TabPFN": 0.745,
+          "attention": {
+            "all": {
+              "H_norm": 0.76138,
+              "eff_rank": 86.0325,
+              "eff_ratio": 0.3414,
+              "top1_mass": 0.16815,
+              "top10_mass": 0.3934,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.87323
+            },
+            "middle": {
+              "H_norm": 0.7216
+            },
+            "deep": {
+              "H_norm": 0.68932
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.4096,
+                "H_norm": 0.9783,
+                "eff_rank": 223.54,
+                "eff_ratio": 0.8871,
+                "top1_mass": 0.01571,
+                "top10_mass": 0.09566,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.3796,
+                "H_norm": 0.9729,
+                "eff_rank": 216.94,
+                "eff_ratio": 0.8609,
+                "top1_mass": 0.00895,
+                "top10_mass": 0.08093,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.8026,
+                "H_norm": 0.8685,
+                "eff_rank": 121.82,
+                "eff_ratio": 0.4834,
+                "top1_mass": 0.08627,
+                "top10_mass": 0.22707,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.7225,
+                "H_norm": 0.6732,
+                "eff_rank": 41.37,
+                "eff_ratio": 0.1642,
+                "top1_mass": 0.24041,
+                "top10_mass": 0.45436,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.5829,
+                "H_norm": 0.8288,
+                "eff_rank": 97.8,
+                "eff_ratio": 0.3881,
+                "top1_mass": 0.13808,
+                "top10_mass": 0.33941,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.4783,
+                "H_norm": 0.629,
+                "eff_rank": 32.4,
+                "eff_ratio": 0.1286,
+                "top1_mass": 0.32741,
+                "top10_mass": 0.54688,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.19,
+                "H_norm": 0.7578,
+                "eff_rank": 66.02,
+                "eff_ratio": 0.262,
+                "top1_mass": 0.17154,
+                "top10_mass": 0.4376,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.7092,
+                "H_norm": 0.6708,
+                "eff_rank": 40.82,
+                "eff_ratio": 0.162,
+                "top1_mass": 0.26213,
+                "top10_mass": 0.4921,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.3273,
+                "H_norm": 0.7826,
+                "eff_rank": 75.74,
+                "eff_ratio": 0.3005,
+                "top1_mass": 0.13342,
+                "top10_mass": 0.40601,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.6324,
+                "H_norm": 0.6569,
+                "eff_rank": 37.8,
+                "eff_ratio": 0.15,
+                "top1_mass": 0.23376,
+                "top10_mass": 0.49988,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.8536,
+                "H_norm": 0.6969,
+                "eff_rank": 47.16,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.21028,
+                "top10_mass": 0.49231,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.4334,
+                "H_norm": 0.6209,
+                "eff_rank": 30.98,
+                "eff_ratio": 0.1229,
+                "top1_mass": 0.18983,
+                "top10_mass": 0.64854,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.585,
+            "XGBoost": 0.635,
+            "LogReg": 0.595
+          },
+          "time": 2.36
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 252,
+          "TabPFN": 0.745,
+          "attention": {
+            "all": {
+              "H_norm": 0.76138,
+              "eff_rank": 86.0325,
+              "eff_ratio": 0.3414,
+              "top1_mass": 0.16815,
+              "top10_mass": 0.3934,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.87323
+            },
+            "middle": {
+              "H_norm": 0.7216
+            },
+            "deep": {
+              "H_norm": 0.68932
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.4096,
+                "H_norm": 0.9783,
+                "eff_rank": 223.54,
+                "eff_ratio": 0.8871,
+                "top1_mass": 0.01571,
+                "top10_mass": 0.09566,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.3796,
+                "H_norm": 0.9729,
+                "eff_rank": 216.94,
+                "eff_ratio": 0.8609,
+                "top1_mass": 0.00895,
+                "top10_mass": 0.08093,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.8026,
+                "H_norm": 0.8685,
+                "eff_rank": 121.82,
+                "eff_ratio": 0.4834,
+                "top1_mass": 0.08627,
+                "top10_mass": 0.22707,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.7225,
+                "H_norm": 0.6732,
+                "eff_rank": 41.37,
+                "eff_ratio": 0.1642,
+                "top1_mass": 0.24041,
+                "top10_mass": 0.45436,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.5829,
+                "H_norm": 0.8288,
+                "eff_rank": 97.8,
+                "eff_ratio": 0.3881,
+                "top1_mass": 0.13808,
+                "top10_mass": 0.33941,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.4783,
+                "H_norm": 0.629,
+                "eff_rank": 32.4,
+                "eff_ratio": 0.1286,
+                "top1_mass": 0.32741,
+                "top10_mass": 0.54688,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.19,
+                "H_norm": 0.7578,
+                "eff_rank": 66.02,
+                "eff_ratio": 0.262,
+                "top1_mass": 0.17154,
+                "top10_mass": 0.4376,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.7092,
+                "H_norm": 0.6708,
+                "eff_rank": 40.82,
+                "eff_ratio": 0.162,
+                "top1_mass": 0.26213,
+                "top10_mass": 0.4921,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.3273,
+                "H_norm": 0.7826,
+                "eff_rank": 75.74,
+                "eff_ratio": 0.3005,
+                "top1_mass": 0.13342,
+                "top10_mass": 0.40601,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.6324,
+                "H_norm": 0.6569,
+                "eff_rank": 37.8,
+                "eff_ratio": 0.15,
+                "top1_mass": 0.23376,
+                "top10_mass": 0.49988,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.8536,
+                "H_norm": 0.6969,
+                "eff_rank": 47.16,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.21028,
+                "top10_mass": 0.49231,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.4334,
+                "H_norm": 0.6209,
+                "eff_rank": 30.98,
+                "eff_ratio": 0.1229,
+                "top1_mass": 0.18983,
+                "top10_mass": 0.64854,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.585,
+            "XGBoost": 0.635,
+            "LogReg": 0.595
+          },
+          "time": 2.34
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 252,
+          "TabPFN": 0.745,
+          "attention": {
+            "all": {
+              "H_norm": 0.76138,
+              "eff_rank": 86.0325,
+              "eff_ratio": 0.3414,
+              "top1_mass": 0.16815,
+              "top10_mass": 0.3934,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.87323
+            },
+            "middle": {
+              "H_norm": 0.7216
+            },
+            "deep": {
+              "H_norm": 0.68932
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.4096,
+                "H_norm": 0.9783,
+                "eff_rank": 223.54,
+                "eff_ratio": 0.8871,
+                "top1_mass": 0.01571,
+                "top10_mass": 0.09566,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.3796,
+                "H_norm": 0.9729,
+                "eff_rank": 216.94,
+                "eff_ratio": 0.8609,
+                "top1_mass": 0.00895,
+                "top10_mass": 0.08093,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.8026,
+                "H_norm": 0.8685,
+                "eff_rank": 121.82,
+                "eff_ratio": 0.4834,
+                "top1_mass": 0.08627,
+                "top10_mass": 0.22707,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.7225,
+                "H_norm": 0.6732,
+                "eff_rank": 41.37,
+                "eff_ratio": 0.1642,
+                "top1_mass": 0.24041,
+                "top10_mass": 0.45436,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.5829,
+                "H_norm": 0.8288,
+                "eff_rank": 97.8,
+                "eff_ratio": 0.3881,
+                "top1_mass": 0.13808,
+                "top10_mass": 0.33941,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.4783,
+                "H_norm": 0.629,
+                "eff_rank": 32.4,
+                "eff_ratio": 0.1286,
+                "top1_mass": 0.32741,
+                "top10_mass": 0.54688,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.19,
+                "H_norm": 0.7578,
+                "eff_rank": 66.02,
+                "eff_ratio": 0.262,
+                "top1_mass": 0.17154,
+                "top10_mass": 0.4376,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.7092,
+                "H_norm": 0.6708,
+                "eff_rank": 40.82,
+                "eff_ratio": 0.162,
+                "top1_mass": 0.26213,
+                "top10_mass": 0.4921,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.3273,
+                "H_norm": 0.7826,
+                "eff_rank": 75.74,
+                "eff_ratio": 0.3005,
+                "top1_mass": 0.13342,
+                "top10_mass": 0.40601,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.6324,
+                "H_norm": 0.6569,
+                "eff_rank": 37.8,
+                "eff_ratio": 0.15,
+                "top1_mass": 0.23376,
+                "top10_mass": 0.49988,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.8536,
+                "H_norm": 0.6969,
+                "eff_rank": 47.16,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.21028,
+                "top10_mass": 0.49231,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.4334,
+                "H_norm": 0.6209,
+                "eff_rank": 30.98,
+                "eff_ratio": 0.1229,
+                "top1_mass": 0.18983,
+                "top10_mass": 0.64854,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.585,
+            "XGBoost": 0.635,
+            "LogReg": 0.595
+          },
+          "time": 2.34
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 252,
+          "TabPFN": 0.745,
+          "attention": {
+            "all": {
+              "H_norm": 0.76138,
+              "eff_rank": 86.0325,
+              "eff_ratio": 0.3414,
+              "top1_mass": 0.16815,
+              "top10_mass": 0.3934,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.87323
+            },
+            "middle": {
+              "H_norm": 0.7216
+            },
+            "deep": {
+              "H_norm": 0.68932
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.4096,
+                "H_norm": 0.9783,
+                "eff_rank": 223.54,
+                "eff_ratio": 0.8871,
+                "top1_mass": 0.01571,
+                "top10_mass": 0.09566,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.3796,
+                "H_norm": 0.9729,
+                "eff_rank": 216.94,
+                "eff_ratio": 0.8609,
+                "top1_mass": 0.00895,
+                "top10_mass": 0.08093,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.8026,
+                "H_norm": 0.8685,
+                "eff_rank": 121.82,
+                "eff_ratio": 0.4834,
+                "top1_mass": 0.08627,
+                "top10_mass": 0.22707,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.7225,
+                "H_norm": 0.6732,
+                "eff_rank": 41.37,
+                "eff_ratio": 0.1642,
+                "top1_mass": 0.24041,
+                "top10_mass": 0.45436,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.5829,
+                "H_norm": 0.8288,
+                "eff_rank": 97.8,
+                "eff_ratio": 0.3881,
+                "top1_mass": 0.13808,
+                "top10_mass": 0.33941,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.4783,
+                "H_norm": 0.629,
+                "eff_rank": 32.4,
+                "eff_ratio": 0.1286,
+                "top1_mass": 0.32741,
+                "top10_mass": 0.54688,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.19,
+                "H_norm": 0.7578,
+                "eff_rank": 66.02,
+                "eff_ratio": 0.262,
+                "top1_mass": 0.17154,
+                "top10_mass": 0.4376,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.7092,
+                "H_norm": 0.6708,
+                "eff_rank": 40.82,
+                "eff_ratio": 0.162,
+                "top1_mass": 0.26213,
+                "top10_mass": 0.4921,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.3273,
+                "H_norm": 0.7826,
+                "eff_rank": 75.74,
+                "eff_ratio": 0.3005,
+                "top1_mass": 0.13342,
+                "top10_mass": 0.40601,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.6324,
+                "H_norm": 0.6569,
+                "eff_rank": 37.8,
+                "eff_ratio": 0.15,
+                "top1_mass": 0.23376,
+                "top10_mass": 0.49988,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.8536,
+                "H_norm": 0.6969,
+                "eff_rank": 47.16,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.21028,
+                "top10_mass": 0.49231,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.4334,
+                "H_norm": 0.6209,
+                "eff_rank": 30.98,
+                "eff_ratio": 0.1229,
+                "top1_mass": 0.18983,
+                "top10_mass": 0.64854,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.585,
+            "XGBoost": 0.635,
+            "LogReg": 0.595
+          },
+          "time": 2.39
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "C": 252,
+          "TabPFN": 0.745,
+          "attention": {
+            "all": {
+              "H_norm": 0.76138,
+              "eff_rank": 86.0325,
+              "eff_ratio": 0.3414,
+              "top1_mass": 0.16815,
+              "top10_mass": 0.3934,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.87323
+            },
+            "middle": {
+              "H_norm": 0.7216
+            },
+            "deep": {
+              "H_norm": 0.68932
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.4096,
+                "H_norm": 0.9783,
+                "eff_rank": 223.54,
+                "eff_ratio": 0.8871,
+                "top1_mass": 0.01571,
+                "top10_mass": 0.09566,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.3796,
+                "H_norm": 0.9729,
+                "eff_rank": 216.94,
+                "eff_ratio": 0.8609,
+                "top1_mass": 0.00895,
+                "top10_mass": 0.08093,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.8026,
+                "H_norm": 0.8685,
+                "eff_rank": 121.82,
+                "eff_ratio": 0.4834,
+                "top1_mass": 0.08627,
+                "top10_mass": 0.22707,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.7225,
+                "H_norm": 0.6732,
+                "eff_rank": 41.37,
+                "eff_ratio": 0.1642,
+                "top1_mass": 0.24041,
+                "top10_mass": 0.45436,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.5829,
+                "H_norm": 0.8288,
+                "eff_rank": 97.8,
+                "eff_ratio": 0.3881,
+                "top1_mass": 0.13808,
+                "top10_mass": 0.33941,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.4783,
+                "H_norm": 0.629,
+                "eff_rank": 32.4,
+                "eff_ratio": 0.1286,
+                "top1_mass": 0.32741,
+                "top10_mass": 0.54688,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.19,
+                "H_norm": 0.7578,
+                "eff_rank": 66.02,
+                "eff_ratio": 0.262,
+                "top1_mass": 0.17154,
+                "top10_mass": 0.4376,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.7092,
+                "H_norm": 0.6708,
+                "eff_rank": 40.82,
+                "eff_ratio": 0.162,
+                "top1_mass": 0.26213,
+                "top10_mass": 0.4921,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.3273,
+                "H_norm": 0.7826,
+                "eff_rank": 75.74,
+                "eff_ratio": 0.3005,
+                "top1_mass": 0.13342,
+                "top10_mass": 0.40601,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.6324,
+                "H_norm": 0.6569,
+                "eff_rank": 37.8,
+                "eff_ratio": 0.15,
+                "top1_mass": 0.23376,
+                "top10_mass": 0.49988,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.8536,
+                "H_norm": 0.6969,
+                "eff_rank": 47.16,
+                "eff_ratio": 0.1871,
+                "top1_mass": 0.21028,
+                "top10_mass": 0.49231,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.4334,
+                "H_norm": 0.6209,
+                "eff_rank": 30.98,
+                "eff_ratio": 0.1229,
+                "top1_mass": 0.18983,
+                "top10_mass": 0.64854,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.585,
+            "XGBoost": 0.635,
+            "LogReg": 0.595
+          },
+          "time": 2.46
+        }
+      ]
+    },
+    "age_archs4": {
+      "dataset": "age_archs4",
+      "task": "reg",
+      "n_train": 600,
+      "n_test": 200,
+      "metric": "r2",
+      "records": [
+        {
+          "d": 50,
+          "metric": "r2",
+          "C": 27,
+          "TabPFN": 0.1098,
+          "attention": {
+            "all": {
+              "H_norm": 0.78174,
+              "eff_rank": 13.865,
+              "eff_ratio": 0.51346,
+              "top1_mass": 0.26078,
+              "top10_mass": 0.71006,
+              "C": 27
+            },
+            "shallow": {
+              "H_norm": 0.82488
+            },
+            "middle": {
+              "H_norm": 0.73562
+            },
+            "deep": {
+              "H_norm": 0.78473
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 2.1413,
+                "H_norm": 0.6497,
+                "eff_rank": 8.51,
+                "eff_ratio": 0.3152,
+                "top1_mass": 0.37582,
+                "top10_mass": 0.63258,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.1099,
+                "H_norm": 0.9436,
+                "eff_rank": 22.42,
+                "eff_ratio": 0.8303,
+                "top1_mass": 0.07735,
+                "top10_mass": 0.57367,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.1389,
+                "H_norm": 0.9524,
+                "eff_rank": 23.08,
+                "eff_ratio": 0.8547,
+                "top1_mass": 0.07607,
+                "top10_mass": 0.55397,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 2.4845,
+                "H_norm": 0.7538,
+                "eff_rank": 12.0,
+                "eff_ratio": 0.4443,
+                "top1_mass": 0.25948,
+                "top10_mass": 0.69488,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 2.5213,
+                "H_norm": 0.765,
+                "eff_rank": 12.44,
+                "eff_ratio": 0.4609,
+                "top1_mass": 0.29005,
+                "top10_mass": 0.74243,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 2.6437,
+                "H_norm": 0.8021,
+                "eff_rank": 14.07,
+                "eff_ratio": 0.521,
+                "top1_mass": 0.23621,
+                "top10_mass": 0.72536,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.0058,
+                "H_norm": 0.6086,
+                "eff_rank": 7.43,
+                "eff_ratio": 0.2753,
+                "top1_mass": 0.431,
+                "top10_mass": 0.82928,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 2.5273,
+                "H_norm": 0.7668,
+                "eff_rank": 12.52,
+                "eff_ratio": 0.4637,
+                "top1_mass": 0.31162,
+                "top10_mass": 0.72598,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.3911,
+                "H_norm": 0.7255,
+                "eff_rank": 10.93,
+                "eff_ratio": 0.4047,
+                "top1_mass": 0.34279,
+                "top10_mass": 0.74974,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.4694,
+                "H_norm": 0.7493,
+                "eff_rank": 11.82,
+                "eff_ratio": 0.4376,
+                "top1_mass": 0.29288,
+                "top10_mass": 0.80521,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 2.66,
+                "H_norm": 0.8071,
+                "eff_rank": 14.3,
+                "eff_ratio": 0.5295,
+                "top1_mass": 0.24192,
+                "top10_mass": 0.7665,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 2.8247,
+                "H_norm": 0.857,
+                "eff_rank": 16.86,
+                "eff_ratio": 0.6243,
+                "top1_mass": 0.19413,
+                "top10_mass": 0.7211,
+                "C": 27,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.138,
+            "XGBoost": -0.0436,
+            "Ridge": 0.041
+          },
+          "time": 0.91
+        },
+        {
+          "d": 100,
+          "metric": "r2",
+          "C": 52,
+          "TabPFN": 0.1515,
+          "attention": {
+            "all": {
+              "H_norm": 0.78325,
+              "eff_rank": 24.09,
+              "eff_ratio": 0.46328,
+              "top1_mass": 0.23341,
+              "top10_mass": 0.54324,
+              "C": 52
+            },
+            "shallow": {
+              "H_norm": 0.84278
+            },
+            "middle": {
+              "H_norm": 0.73795
+            },
+            "deep": {
+              "H_norm": 0.76902
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 2.6558,
+                "H_norm": 0.6721,
+                "eff_rank": 14.24,
+                "eff_ratio": 0.2738,
+                "top1_mass": 0.32771,
+                "top10_mass": 0.50074,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 3.7933,
+                "H_norm": 0.96,
+                "eff_rank": 44.4,
+                "eff_ratio": 0.8539,
+                "top1_mass": 0.03928,
+                "top10_mass": 0.33065,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 3.8185,
+                "H_norm": 0.9664,
+                "eff_rank": 45.54,
+                "eff_ratio": 0.8757,
+                "top1_mass": 0.041,
+                "top10_mass": 0.32079,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.0527,
+                "H_norm": 0.7726,
+                "eff_rank": 21.17,
+                "eff_ratio": 0.4072,
+                "top1_mass": 0.22358,
+                "top10_mass": 0.50537,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 3.0882,
+                "H_norm": 0.7816,
+                "eff_rank": 21.94,
+                "eff_ratio": 0.4219,
+                "top1_mass": 0.24795,
+                "top10_mass": 0.5734,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.2687,
+                "H_norm": 0.8273,
+                "eff_rank": 26.28,
+                "eff_ratio": 0.5053,
+                "top1_mass": 0.17166,
+                "top10_mass": 0.53043,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.2715,
+                "H_norm": 0.5749,
+                "eff_rank": 9.69,
+                "eff_ratio": 0.1864,
+                "top1_mass": 0.44953,
+                "top10_mass": 0.67069,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.0345,
+                "H_norm": 0.768,
+                "eff_rank": 20.79,
+                "eff_ratio": 0.3998,
+                "top1_mass": 0.28366,
+                "top10_mass": 0.58067,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 2.8844,
+                "H_norm": 0.73,
+                "eff_rank": 17.89,
+                "eff_ratio": 0.3441,
+                "top1_mass": 0.31665,
+                "top10_mass": 0.6144,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 2.8286,
+                "H_norm": 0.7159,
+                "eff_rank": 16.92,
+                "eff_ratio": 0.3254,
+                "top1_mass": 0.28696,
+                "top10_mass": 0.702,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.1476,
+                "H_norm": 0.7966,
+                "eff_rank": 23.28,
+                "eff_ratio": 0.4477,
+                "top1_mass": 0.21821,
+                "top10_mass": 0.61963,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.2937,
+                "H_norm": 0.8336,
+                "eff_rank": 26.94,
+                "eff_ratio": 0.5181,
+                "top1_mass": 0.19468,
+                "top10_mass": 0.57014,
+                "C": 52,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.1405,
+            "XGBoost": 0.0408,
+            "Ridge": 0.0714
+          },
+          "time": 1.2
+        },
+        {
+          "d": 200,
+          "metric": "r2",
+          "C": 102,
+          "TabPFN": 0.1403,
+          "attention": {
+            "all": {
+              "H_norm": 0.78282,
+              "eff_rank": 42.69333,
+              "eff_ratio": 0.41854,
+              "top1_mass": 0.21383,
+              "top10_mass": 0.43823,
+              "C": 102
+            },
+            "shallow": {
+              "H_norm": 0.84615
+            },
+            "middle": {
+              "H_norm": 0.72445
+            },
+            "deep": {
+              "H_norm": 0.77787
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.0549,
+                "H_norm": 0.6605,
+                "eff_rank": 21.22,
+                "eff_ratio": 0.208,
+                "top1_mass": 0.3461,
+                "top10_mass": 0.4245,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 4.4809,
+                "H_norm": 0.9688,
+                "eff_rank": 88.31,
+                "eff_ratio": 0.8658,
+                "top1_mass": 0.02051,
+                "top10_mass": 0.17858,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 4.4962,
+                "H_norm": 0.9722,
+                "eff_rank": 89.68,
+                "eff_ratio": 0.8792,
+                "top1_mass": 0.0218,
+                "top10_mass": 0.18002,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 3.6219,
+                "H_norm": 0.7831,
+                "eff_rank": 37.41,
+                "eff_ratio": 0.3667,
+                "top1_mass": 0.19757,
+                "top10_mass": 0.37356,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 3.6229,
+                "H_norm": 0.7833,
+                "eff_rank": 37.45,
+                "eff_ratio": 0.3671,
+                "top1_mass": 0.21358,
+                "top10_mass": 0.46605,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 3.6813,
+                "H_norm": 0.796,
+                "eff_rank": 39.7,
+                "eff_ratio": 0.3892,
+                "top1_mass": 0.19068,
+                "top10_mass": 0.43582,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 2.5812,
+                "H_norm": 0.5581,
+                "eff_rank": 13.21,
+                "eff_ratio": 0.1295,
+                "top1_mass": 0.42737,
+                "top10_mass": 0.6626,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 3.5166,
+                "H_norm": 0.7604,
+                "eff_rank": 33.67,
+                "eff_ratio": 0.3301,
+                "top1_mass": 0.27156,
+                "top10_mass": 0.49767,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 3.3674,
+                "H_norm": 0.7281,
+                "eff_rank": 29.0,
+                "eff_ratio": 0.2844,
+                "top1_mass": 0.30217,
+                "top10_mass": 0.52475,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.3016,
+                "H_norm": 0.7139,
+                "eff_rank": 27.16,
+                "eff_ratio": 0.2662,
+                "top1_mass": 0.26196,
+                "top10_mass": 0.60176,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 3.7568,
+                "H_norm": 0.8123,
+                "eff_rank": 42.81,
+                "eff_ratio": 0.4197,
+                "top1_mass": 0.16156,
+                "top10_mass": 0.49214,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 3.9646,
+                "H_norm": 0.8572,
+                "eff_rank": 52.7,
+                "eff_ratio": 0.5166,
+                "top1_mass": 0.15112,
+                "top10_mass": 0.42127,
+                "C": 102,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.1206,
+            "XGBoost": 0.0399,
+            "Ridge": -0.3488
+          },
+          "time": 2.09
+        },
+        {
+          "d": 500,
+          "metric": "r2",
+          "C": 252,
+          "TabPFN": 0.146,
+          "attention": {
+            "all": {
+              "H_norm": 0.79642,
+              "eff_rank": 98.63083,
+              "eff_ratio": 0.39139,
+              "top1_mass": 0.18208,
+              "top10_mass": 0.32366,
+              "C": 252
+            },
+            "shallow": {
+              "H_norm": 0.85328
+            },
+            "middle": {
+              "H_norm": 0.74362
+            },
+            "deep": {
+              "H_norm": 0.79235
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 3.6637,
+                "H_norm": 0.6626,
+                "eff_rank": 39.01,
+                "eff_ratio": 0.1548,
+                "top1_mass": 0.33864,
+                "top10_mass": 0.37429,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 5.4009,
+                "H_norm": 0.9768,
+                "eff_rank": 221.61,
+                "eff_ratio": 0.8794,
+                "top1_mass": 0.00848,
+                "top10_mass": 0.07631,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 5.4056,
+                "H_norm": 0.9776,
+                "eff_rank": 222.64,
+                "eff_ratio": 0.8835,
+                "top1_mass": 0.00918,
+                "top10_mass": 0.08005,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 4.4019,
+                "H_norm": 0.7961,
+                "eff_rank": 81.6,
+                "eff_ratio": 0.3238,
+                "top1_mass": 0.17579,
+                "top10_mass": 0.26474,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 4.5166,
+                "H_norm": 0.8168,
+                "eff_rank": 91.52,
+                "eff_ratio": 0.3632,
+                "top1_mass": 0.15176,
+                "top10_mass": 0.33289,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 4.3303,
+                "H_norm": 0.7831,
+                "eff_rank": 75.97,
+                "eff_ratio": 0.3015,
+                "top1_mass": 0.19539,
+                "top10_mass": 0.32815,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 3.1505,
+                "H_norm": 0.5698,
+                "eff_rank": 23.35,
+                "eff_ratio": 0.0926,
+                "top1_mass": 0.41588,
+                "top10_mass": 0.53989,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 4.4502,
+                "H_norm": 0.8048,
+                "eff_rank": 85.65,
+                "eff_ratio": 0.3399,
+                "top1_mass": 0.20015,
+                "top10_mass": 0.34746,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.1085,
+                "H_norm": 0.743,
+                "eff_rank": 60.85,
+                "eff_ratio": 0.2415,
+                "top1_mass": 0.25769,
+                "top10_mass": 0.41539,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 3.9492,
+                "H_norm": 0.7142,
+                "eff_rank": 51.9,
+                "eff_ratio": 0.2059,
+                "top1_mass": 0.22664,
+                "top10_mass": 0.49667,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 4.6002,
+                "H_norm": 0.8319,
+                "eff_rank": 99.5,
+                "eff_ratio": 0.3948,
+                "top1_mass": 0.10906,
+                "top10_mass": 0.34626,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 4.8673,
+                "H_norm": 0.8803,
+                "eff_rank": 129.97,
+                "eff_ratio": 0.5158,
+                "top1_mass": 0.09626,
+                "top10_mass": 0.28179,
+                "C": 252,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.1441,
+            "XGBoost": 0.0065,
+            "Ridge": -2.4543
+          },
+          "time": 4.66
+        },
+        {
+          "d": 1000,
+          "metric": "r2",
+          "C": 502,
+          "TabPFN": 0.1703,
+          "attention": {
+            "all": {
+              "H_norm": 0.79855,
+              "eff_rank": 182.71167,
+              "eff_ratio": 0.36396,
+              "top1_mass": 0.17127,
+              "top10_mass": 0.2861,
+              "C": 502
+            },
+            "shallow": {
+              "H_norm": 0.8569
+            },
+            "middle": {
+              "H_norm": 0.73913
+            },
+            "deep": {
+              "H_norm": 0.79962
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 4.1261,
+                "H_norm": 0.6635,
+                "eff_rank": 61.94,
+                "eff_ratio": 0.1234,
+                "top1_mass": 0.33606,
+                "top10_mass": 0.35471,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 6.0883,
+                "H_norm": 0.979,
+                "eff_rank": 440.65,
+                "eff_ratio": 0.8778,
+                "top1_mass": 0.00442,
+                "top10_mass": 0.04038,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 6.0966,
+                "H_norm": 0.9804,
+                "eff_rank": 444.34,
+                "eff_ratio": 0.8851,
+                "top1_mass": 0.0047,
+                "top10_mass": 0.04208,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 5.0039,
+                "H_norm": 0.8047,
+                "eff_rank": 149.0,
+                "eff_ratio": 0.2968,
+                "top1_mass": 0.1655,
+                "top10_mass": 0.21627,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 5.1211,
+                "H_norm": 0.8235,
+                "eff_rank": 167.52,
+                "eff_ratio": 0.3337,
+                "top1_mass": 0.13712,
+                "top10_mass": 0.26553,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 4.8574,
+                "H_norm": 0.7811,
+                "eff_rank": 128.68,
+                "eff_ratio": 0.2563,
+                "top1_mass": 0.19794,
+                "top10_mass": 0.27627,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 3.5846,
+                "H_norm": 0.5764,
+                "eff_rank": 36.04,
+                "eff_ratio": 0.0718,
+                "top1_mass": 0.37917,
+                "top10_mass": 0.52769,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 4.8224,
+                "H_norm": 0.7755,
+                "eff_rank": 124.26,
+                "eff_ratio": 0.2475,
+                "top1_mass": 0.23529,
+                "top10_mass": 0.34923,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 4.6167,
+                "H_norm": 0.7424,
+                "eff_rank": 101.16,
+                "eff_ratio": 0.2015,
+                "top1_mass": 0.23766,
+                "top10_mass": 0.39401,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 4.463,
+                "H_norm": 0.7177,
+                "eff_rank": 86.74,
+                "eff_ratio": 0.1728,
+                "top1_mass": 0.1927,
+                "top10_mass": 0.46318,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 5.2281,
+                "H_norm": 0.8407,
+                "eff_rank": 186.44,
+                "eff_ratio": 0.3714,
+                "top1_mass": 0.09319,
+                "top10_mass": 0.29021,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 5.5826,
+                "H_norm": 0.8977,
+                "eff_rank": 265.77,
+                "eff_ratio": 0.5294,
+                "top1_mass": 0.0715,
+                "top10_mass": 0.21359,
+                "C": 502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.162,
+            "XGBoost": 0.0449,
+            "Ridge": -1.7453
+          },
+          "time": 9.33
+        },
+        {
+          "d": 2000,
+          "metric": "r2",
+          "C": 1002,
+          "TabPFN": 0.1394,
+          "attention": {
+            "all": {
+              "H_norm": 0.83458,
+              "eff_rank": 404.92667,
+              "eff_ratio": 0.40411,
+              "top1_mass": 0.12633,
+              "top10_mass": 0.21828,
+              "C": 1002
+            },
+            "shallow": {
+              "H_norm": 0.86408
+            },
+            "middle": {
+              "H_norm": 0.7942
+            },
+            "deep": {
+              "H_norm": 0.84545
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 4.6921,
+                "H_norm": 0.6791,
+                "eff_rank": 109.08,
+                "eff_ratio": 0.1089,
+                "top1_mass": 0.2781,
+                "top10_mass": 0.34446,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 6.7821,
+                "H_norm": 0.9815,
+                "eff_rank": 881.93,
+                "eff_ratio": 0.8802,
+                "top1_mass": 0.00227,
+                "top10_mass": 0.02089,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 6.7911,
+                "H_norm": 0.9828,
+                "eff_rank": 889.9,
+                "eff_ratio": 0.8881,
+                "top1_mass": 0.00242,
+                "top10_mass": 0.02206,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 5.617,
+                "H_norm": 0.8129,
+                "eff_rank": 275.08,
+                "eff_ratio": 0.2745,
+                "top1_mass": 0.15793,
+                "top10_mass": 0.1866,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 5.912,
+                "H_norm": 0.8556,
+                "eff_rank": 369.45,
+                "eff_ratio": 0.3687,
+                "top1_mass": 0.08675,
+                "top10_mass": 0.196,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 5.7681,
+                "H_norm": 0.8348,
+                "eff_rank": 319.94,
+                "eff_ratio": 0.3193,
+                "top1_mass": 0.10472,
+                "top10_mass": 0.21726,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.2298,
+                "H_norm": 0.6122,
+                "eff_rank": 68.71,
+                "eff_ratio": 0.0686,
+                "top1_mass": 0.3158,
+                "top10_mass": 0.45301,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 6.0408,
+                "H_norm": 0.8742,
+                "eff_rank": 420.25,
+                "eff_ratio": 0.4194,
+                "top1_mass": 0.11062,
+                "top10_mass": 0.18669,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 5.387,
+                "H_norm": 0.7796,
+                "eff_rank": 218.54,
+                "eff_ratio": 0.2181,
+                "top1_mass": 0.19631,
+                "top10_mass": 0.30758,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 5.4169,
+                "H_norm": 0.784,
+                "eff_rank": 225.19,
+                "eff_ratio": 0.2247,
+                "top1_mass": 0.14682,
+                "top10_mass": 0.34328,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 6.1329,
+                "H_norm": 0.8876,
+                "eff_rank": 460.77,
+                "eff_ratio": 0.4598,
+                "top1_mass": 0.06801,
+                "top10_mass": 0.19731,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 6.4302,
+                "H_norm": 0.9306,
+                "eff_rank": 620.28,
+                "eff_ratio": 0.619,
+                "top1_mass": 0.04618,
+                "top10_mass": 0.14422,
+                "C": 1002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.1713,
+            "XGBoost": 0.0168,
+            "Ridge": -0.9496
+          },
+          "time": 18.25
+        },
+        {
+          "d": 5000,
+          "metric": "r2",
+          "C": 2502,
+          "TabPFN": 0.1166,
+          "attention": {
+            "all": {
+              "H_norm": 0.85386,
+              "eff_rank": 1063.76,
+              "eff_ratio": 0.42518,
+              "top1_mass": 0.10279,
+              "top10_mass": 0.17016,
+              "C": 2502
+            },
+            "shallow": {
+              "H_norm": 0.86323
+            },
+            "middle": {
+              "H_norm": 0.81385
+            },
+            "deep": {
+              "H_norm": 0.8845
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.2112,
+                "H_norm": 0.666,
+                "eff_rank": 183.32,
+                "eff_ratio": 0.0733,
+                "top1_mass": 0.33131,
+                "top10_mass": 0.3382,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 7.7329,
+                "H_norm": 0.9883,
+                "eff_rank": 2282.29,
+                "eff_ratio": 0.9122,
+                "top1_mass": 0.00087,
+                "top10_mass": 0.00812,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 7.7424,
+                "H_norm": 0.9895,
+                "eff_rank": 2304.04,
+                "eff_ratio": 0.9209,
+                "top1_mass": 0.00084,
+                "top10_mass": 0.00782,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 6.3307,
+                "H_norm": 0.8091,
+                "eff_rank": 561.56,
+                "eff_ratio": 0.2244,
+                "top1_mass": 0.16798,
+                "top10_mass": 0.17888,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 7.1866,
+                "H_norm": 0.9184,
+                "eff_rank": 1321.54,
+                "eff_ratio": 0.5282,
+                "top1_mass": 0.04039,
+                "top10_mass": 0.09428,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 6.3765,
+                "H_norm": 0.8149,
+                "eff_rank": 587.9,
+                "eff_ratio": 0.235,
+                "top1_mass": 0.14368,
+                "top10_mass": 0.20045,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 4.9513,
+                "H_norm": 0.6328,
+                "eff_rank": 141.36,
+                "eff_ratio": 0.0565,
+                "top1_mass": 0.23789,
+                "top10_mass": 0.42076,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 6.9586,
+                "H_norm": 0.8893,
+                "eff_rank": 1052.13,
+                "eff_ratio": 0.4205,
+                "top1_mass": 0.07749,
+                "top10_mass": 0.14312,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 6.7308,
+                "H_norm": 0.8602,
+                "eff_rank": 837.82,
+                "eff_ratio": 0.3349,
+                "top1_mass": 0.08831,
+                "top10_mass": 0.17872,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 6.4013,
+                "H_norm": 0.8181,
+                "eff_rank": 602.62,
+                "eff_ratio": 0.2409,
+                "top1_mass": 0.08553,
+                "top10_mass": 0.25135,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 7.2959,
+                "H_norm": 0.9324,
+                "eff_rank": 1474.25,
+                "eff_ratio": 0.5892,
+                "top1_mass": 0.02511,
+                "top10_mass": 0.1037,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 7.2558,
+                "H_norm": 0.9273,
+                "eff_rank": 1416.29,
+                "eff_ratio": 0.5661,
+                "top1_mass": 0.03404,
+                "top10_mass": 0.11649,
+                "C": 2502,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.1775,
+            "XGBoost": 0.1145,
+            "Ridge": -0.1849
+          },
+          "time": 54.97
+        },
+        {
+          "d": 10000,
+          "metric": "r2",
+          "C": 5002,
+          "TabPFN": 0.0674,
+          "attention": {
+            "all": {
+              "H_norm": 0.86438,
+              "eff_rank": 2200.52583,
+              "eff_ratio": 0.43993,
+              "top1_mass": 0.09292,
+              "top10_mass": 0.13632,
+              "C": 5002
+            },
+            "shallow": {
+              "H_norm": 0.8642
+            },
+            "middle": {
+              "H_norm": 0.82575
+            },
+            "deep": {
+              "H_norm": 0.9032
+            },
+            "per_layer": {
+              "L00": {
+                "H_mean": 5.6607,
+                "H_norm": 0.6646,
+                "eff_rank": 287.36,
+                "eff_ratio": 0.0574,
+                "top1_mass": 0.33365,
+                "top10_mass": 0.33592,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L01": {
+                "H_mean": 8.4292,
+                "H_norm": 0.9896,
+                "eff_rank": 4579.0,
+                "eff_ratio": 0.9154,
+                "top1_mass": 0.00044,
+                "top10_mass": 0.00412,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L02": {
+                "H_mean": 8.4382,
+                "H_norm": 0.9907,
+                "eff_rank": 4620.38,
+                "eff_ratio": 0.9237,
+                "top1_mass": 0.00042,
+                "top10_mass": 0.004,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L03": {
+                "H_mean": 6.9153,
+                "H_norm": 0.8119,
+                "eff_rank": 1007.56,
+                "eff_ratio": 0.2014,
+                "top1_mass": 0.16686,
+                "top10_mass": 0.1727,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L04": {
+                "H_mean": 7.8868,
+                "H_norm": 0.9259,
+                "eff_rank": 2661.84,
+                "eff_ratio": 0.5322,
+                "top1_mass": 0.02858,
+                "top10_mass": 0.07081,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L05": {
+                "H_mean": 7.0421,
+                "H_norm": 0.8268,
+                "eff_rank": 1143.74,
+                "eff_ratio": 0.2287,
+                "top1_mass": 0.10122,
+                "top10_mass": 0.18658,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L06": {
+                "H_mean": 5.3027,
+                "H_norm": 0.6226,
+                "eff_rank": 200.88,
+                "eff_ratio": 0.0402,
+                "top1_mass": 0.31804,
+                "top10_mass": 0.37967,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L07": {
+                "H_mean": 7.9021,
+                "H_norm": 0.9277,
+                "eff_rank": 2703.04,
+                "eff_ratio": 0.5404,
+                "top1_mass": 0.03523,
+                "top10_mass": 0.06723,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L08": {
+                "H_mean": 7.5857,
+                "H_norm": 0.8906,
+                "eff_rank": 1969.77,
+                "eff_ratio": 0.3938,
+                "top1_mass": 0.05025,
+                "top10_mass": 0.10712,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L09": {
+                "H_mean": 7.2197,
+                "H_norm": 0.8476,
+                "eff_rank": 1366.14,
+                "eff_ratio": 0.2731,
+                "top1_mass": 0.03585,
+                "top10_mass": 0.15456,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L10": {
+                "H_mean": 7.9771,
+                "H_norm": 0.9365,
+                "eff_rank": 2913.57,
+                "eff_ratio": 0.5825,
+                "top1_mass": 0.01554,
+                "top10_mass": 0.06706,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              },
+              "L11": {
+                "H_mean": 7.9906,
+                "H_norm": 0.9381,
+                "eff_rank": 2953.03,
+                "eff_ratio": 0.5904,
+                "top1_mass": 0.02901,
+                "top10_mass": 0.08607,
+                "C": 5002,
+                "H": 6,
+                "D": 32,
+                "rows_sampled": 8
+              }
+            }
+          },
+          "baselines": {
+            "RandomForest": 0.1824,
+            "XGBoost": 0.1791,
+            "Ridge": 0.0014
+          },
+          "time": 122.71
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 521.5
+}

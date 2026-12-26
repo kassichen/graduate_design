@@ -2,7 +2,7 @@
 import h5py, numpy as np, re, time
 from collections import Counter
 
-H5 = r'D:\graduation_project\raw_data\human_gene_v2.latest.h5'
+H5 = r'D:\graduation_data\human_gene_v2.latest.h5'
 f = h5py.File(H5, 'r')
 g = f['meta/samples']
 n = len(g['geo_accession'])

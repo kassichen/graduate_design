@@ -200,7 +200,7 @@ def load_data(data_id):
     from sklearn.preprocessing import LabelEncoder
 
     # 本地 npz 缓存 (用于稀疏 ARFF 等慢加载数据集)
-    npz_cache = os.path.join(OUTPUT_DIR, '..', 'raw_data', f'dataset_{data_id}.npz')
+    npz_cache = os.path.join(r'D:\graduation_data', f'dataset_{data_id}.npz')
     npz_cache = os.path.normpath(npz_cache)
     if os.path.exists(npz_cache):
         d = np.load(npz_cache)

@@ -1,8 +1,8 @@
 """Pre-download large OpenML ARFF files via curl (verified MD5) into sklearn cache."""
 import os, subprocess, gzip, hashlib, openml, shutil
 
-CACHE = r'C:\Users\Administrator\scikit_learn_data\openml.org'
-TMP = r'D:\graduation_project\raw_data\openml_tmp'
+CACHE = r'D:\graduation_data\cache\scikit_learn_data\openml.org'
+TMP = r'D:\graduation_data\openml_tmp'
 os.makedirs(TMP, exist_ok=True)
 PROXY = 'http://127.0.0.1:7897'
 

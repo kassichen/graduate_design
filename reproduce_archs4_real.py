@@ -19,7 +19,7 @@ from sklearn.metrics import accuracy_score, r2_score, mean_absolute_error
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.linear_model import LogisticRegression, Ridge
 
-RAW = r'D:\graduation_project\raw_data'
+RAW = r'D:\graduation_data'
 OUT = r'D:\graduation_project\benchmark_results'
 os.makedirs(OUT, exist_ok=True)
 

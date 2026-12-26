@@ -2,8 +2,8 @@
 import gzip, os, time
 import numpy as np
 
-GZ = r'C:\Users\Administrator\scikit_learn_data\openml.org\data\v1\download\18631146\gisette.sparse_arff.gz'
-NPZ = r'D:\graduation_project\raw_data\gisette_41026.npz'
+GZ = r'D:\graduation_data\cache\scikit_learn_data\openml.org\data\v1\download\18631146\gisette.sparse_arff.gz'
+NPZ = r'D:\graduation_data\gisette_41026.npz'
 
 if os.path.exists(NPZ):
     d = np.load(NPZ)

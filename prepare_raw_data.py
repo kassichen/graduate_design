@@ -21,7 +21,7 @@ warnings.filterwarnings('ignore')
 # ============================================================
 # 配置
 # ============================================================
-OUTPUT_DIR = r'D:\graduation_project\raw_data'
+OUTPUT_DIR = r'D:\graduation_data'
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # ============================================================
@@ -29,7 +29,7 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 # ============================================================
 print("=" * 60)
 print("获取 ARCHS4 人类基因矩阵文件...")
-LOCAL_H5 = r'D:\graduation_project\raw_data\human_gene_v2.latest.h5'
+LOCAL_H5 = r'D:\graduation_data\human_gene_v2.latest.h5'
 if os.path.exists(LOCAL_H5):
     h5_file = LOCAL_H5
 else:

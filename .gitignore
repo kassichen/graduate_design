@@ -31,6 +31,7 @@ Thumbs.db
 *.jpeg
 *.png
 *.gif
+!benchmark_results/*.png
 
 # Large data files
 *.h5
