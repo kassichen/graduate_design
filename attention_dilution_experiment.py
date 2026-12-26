@@ -127,9 +127,10 @@ def make_tabpfn(task, max_features, n_estimators=1, device="cuda"):
     )
 
 
-def measure_attention(model, Xte, max_rows=8, head_chunk=128, topk=10):
+def measure_attention(model, Xte, max_rows=8, head_chunk=128, topk=10, tau=1.0):
     """
     挂 hook 到全部 12 层 AlongRowAttention，分块计算注意力诊断指标。
+    tau: 注意力温度缩放因子，A=softmax(qk^T/(tau*sqrt(D)))，与温度干预前向保持一致。
     返回 dict: {layer_i: {H_norm, eff_rank, eff_ratio, top1_mass, top10_mass, C, H, D}}
     """
     net = model.models_[0]
@@ -147,7 +148,7 @@ def measure_attention(model, Xte, max_rows=8, head_chunk=128, topk=10):
         rows = torch.linspace(0, Br - 1, r).long()
         q = q[rows]  # (r,H,C,D)
         k = k[rows]
-        scale = D ** 0.5
+        scale = tau * (D ** 0.5)
         ent_sum = 0.0
         top1_sum = 0.0
         top10_sum = 0.0
