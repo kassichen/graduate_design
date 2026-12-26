@@ -183,6 +183,9 @@ def measure_attention(model, Xte, max_rows=8, head_chunk=128, topk=10, tau=1.0):
             c["k"] = out.detach()
             if "q" in c:
                 compute_layer(nm, m, c["q"], c["k"])
+                # 统计量已算出，立即释放本层的 q/k，避免 12 层同时持有大张量导致显存溢出
+                c.pop("q", None)
+                c.pop("k", None)
         hk = mod.k_projection.register_forward_hook(k_hook)
         handles += [hq, hk]
     try:

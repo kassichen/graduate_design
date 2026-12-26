@@ -1,0 +1,291 @@
+{
+  "config": {
+    "quick": false,
+    "datasets": "gisette,ibd",
+    "dims": "50,100,200,500,1000,2000",
+    "n_train": 600,
+    "n_test": 200,
+    "max_samples": 1200,
+    "n_estimators": 2,
+    "seed": 42,
+    "out": "tabicl_dimension_results.json"
+  },
+  "attn_protocol": "TabICL v2 row-interaction self-attention (standard softmax, matched to TabPFN AlongRowAttention)",
+  "datasets": {
+    "gisette": {
+      "dataset": "gisette",
+      "task": "class",
+      "metric": "accuracy",
+      "seed": 42,
+      "n_estimators": 2,
+      "max_ok_d": 2000,
+      "stopped_reason": null,
+      "records": [
+        {
+          "d": 50,
+          "metric": "accuracy",
+          "TabICL": 0.835,
+          "attention": {
+            "H_norm": 0.83795,
+            "eff_rank": 26.99601,
+            "eff_ratio": 0.52933,
+            "top1_mass": 0.13863,
+            "C": 51,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.83,
+            "XGBoost": 0.815,
+            "LogReg": 0.83
+          },
+          "time": 1.5
+        },
+        {
+          "d": 100,
+          "metric": "accuracy",
+          "TabICL": 0.845,
+          "attention": {
+            "H_norm": 0.87128,
+            "eff_rank": 53.83699,
+            "eff_ratio": 0.55502,
+            "top1_mass": 0.08661,
+            "C": 97,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.865,
+            "XGBoost": 0.85,
+            "LogReg": 0.835
+          },
+          "time": 1.3
+        },
+        {
+          "d": 200,
+          "metric": "accuracy",
+          "TabICL": 0.905,
+          "attention": {
+            "H_norm": 0.89578,
+            "eff_rank": 113.18451,
+            "eff_ratio": 0.57747,
+            "top1_mass": 0.04807,
+            "C": 196,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.86,
+            "XGBoost": 0.89,
+            "LogReg": 0.855
+          },
+          "time": 1.3
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "TabICL": 0.94,
+          "attention": {
+            "H_norm": 0.91681,
+            "eff_rank": 286.15535,
+            "eff_ratio": 0.59991,
+            "top1_mass": 0.02179,
+            "C": 477,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.9,
+            "XGBoost": 0.91,
+            "LogReg": 0.905
+          },
+          "time": 2.3
+        },
+        {
+          "d": 1000,
+          "metric": "accuracy",
+          "TabICL": 0.945,
+          "attention": {
+            "H_norm": 0.9278,
+            "eff_rank": 568.11134,
+            "eff_ratio": 0.61219,
+            "top1_mass": 0.01115,
+            "C": 928,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.93,
+            "XGBoost": 0.93,
+            "LogReg": 0.935
+          },
+          "time": 3.6
+        },
+        {
+          "d": 2000,
+          "metric": "accuracy",
+          "TabICL": 0.955,
+          "attention": {
+            "H_norm": 0.93513,
+            "eff_rank": 1140.88184,
+            "eff_ratio": 0.61603,
+            "top1_mass": 0.00642,
+            "C": 1852,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.91,
+            "XGBoost": 0.955,
+            "LogReg": 0.95
+          },
+          "time": 7.0
+        }
+      ]
+    },
+    "ibd": {
+      "dataset": "ibd",
+      "task": "class",
+      "metric": "accuracy",
+      "seed": 42,
+      "n_estimators": 2,
+      "max_ok_d": 2000,
+      "stopped_reason": null,
+      "records": [
+        {
+          "d": 50,
+          "metric": "accuracy",
+          "TabICL": 0.487,
+          "attention": {
+            "H_norm": 0.90342,
+            "eff_rank": 36.74,
+            "eff_ratio": 0.68037,
+            "top1_mass": 0.0989,
+            "C": 54,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.4675,
+            "XGBoost": 0.461,
+            "LogReg": 0.5195
+          },
+          "time": 1.2
+        },
+        {
+          "d": 100,
+          "metric": "accuracy",
+          "TabICL": 0.4935,
+          "attention": {
+            "H_norm": 0.92114,
+            "eff_rank": 72.15575,
+            "eff_ratio": 0.69381,
+            "top1_mass": 0.06068,
+            "C": 104,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.474,
+            "XGBoost": 0.4221,
+            "LogReg": 0.474
+          },
+          "time": 1.4
+        },
+        {
+          "d": 200,
+          "metric": "accuracy",
+          "TabICL": 0.5974,
+          "attention": {
+            "H_norm": 0.93684,
+            "eff_rank": 145.94749,
+            "eff_ratio": 0.71543,
+            "top1_mass": 0.03376,
+            "C": 204,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.461,
+            "XGBoost": 0.461,
+            "LogReg": 0.6104
+          },
+          "time": 2.3
+        },
+        {
+          "d": 500,
+          "metric": "accuracy",
+          "TabICL": 0.5519,
+          "attention": {
+            "H_norm": 0.94889,
+            "eff_rank": 367.22517,
+            "eff_ratio": 0.72862,
+            "top1_mass": 0.01524,
+            "C": 504,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.5,
+            "XGBoost": 0.5195,
+            "LogReg": 0.5714
+          },
+          "time": 3.9
+        },
+        {
+          "d": 1000,
+          "metric": "accuracy",
+          "TabICL": 0.5714,
+          "attention": {
+            "H_norm": 0.95061,
+            "eff_rank": 714.25105,
+            "eff_ratio": 0.71141,
+            "top1_mass": 0.00868,
+            "C": 1004,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.474,
+            "XGBoost": 0.4935,
+            "LogReg": 0.6623
+          },
+          "time": 6.6
+        },
+        {
+          "d": 2000,
+          "metric": "accuracy",
+          "TabICL": 0.5325,
+          "attention": {
+            "H_norm": 0.95419,
+            "eff_rank": 1416.43653,
+            "eff_ratio": 0.7068,
+            "top1_mass": 0.00482,
+            "C": 2004,
+            "nh": 8,
+            "hs": 16,
+            "n_blocks": 4
+          },
+          "baselines": {
+            "RandomForest": 0.4481,
+            "XGBoost": 0.526,
+            "LogReg": 0.6429
+          },
+          "time": 13.9
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 47.2
+}

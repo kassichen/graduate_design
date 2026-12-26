@@ -15,8 +15,8 @@ P2 补强实验：样本量混淆排除 —— 高维退化是「p>>n 样本不�
 设计
 ----
 - 数据集：age_archs4（回归）/ gisette（分类），可选 ibd
-- 维度网格 d ∈ {500, 2000, 10000}（嵌套列子集）
-- 训练样本 n_train ∈ {300, 600, 1500, 3000}；**测试集固定为同一批 500 个样本**
+- 维度网格 d ∈ {50, 500, 2000, 10000}（嵌套列子集；d=50 作低维参照）
+- 训练样本 n_train ∈ {300, 600, 1500, 2000, 2500}（d=10000 时仅 {300, 600}，受 24GB 显存约束）；**测试集固定为同一批 500 个样本**
   （先按最大 n_train 划分好，再对训练池做分层嵌套子抽样，保证各 n 的测试集一致）
 - 每点记录：TabPFN test / train 分数、12 层注意力诊断 top1 / H_norm / eff_ratio、
   RF / XGB / LogReg(Ridge) 基线
@@ -41,8 +41,15 @@ from attention_dilution_experiment import (
     aggregate_attention, eval_baselines, OUT_DIR,
 )
 
-DIMS = [500, 2000, 10000]
-N_TRAINS = [300, 600, 1500, 3000]
+DIMS = [50, 500, 2000, 10000]
+# 显存上限约束（RTX 3090 24GB，实测；measure_attention 已修复 hook 持张量泄漏后）：
+#   d=500:  n=1500 11.2GB, n=2000 14.9GB, n=2500 18.5GB, n=3000 超出 24GB（溢出到共享内存，>3h 未回）
+#   d=2000: n=600 2.8GB, n=1500 6.3GB, n=2000 8.3GB
+#   d=10000: n=600 13.4GB, n=1500 超时
+# 因此 n 网格按维度的可行域裁剪：d<=2000 用 [300,600,1500,2000,2500]；d=10000 只测 [300,600]
+N_TRAINS = [300, 600, 1500, 2000, 2500]
+N_TRAINS_LARGE_D = [300, 600]   # d > 5000 时只保留小 n
+LARGE_D_THRESHOLD = 5000  # d >= 5000 时只测小 n（gisette 原始 5000 维亦适用）
 
 
 def score_of(task, y, pred):
@@ -91,29 +98,50 @@ def main():
         args.device = "cpu"
 
     n_max = max(n_trains)
-    results = {"config": vars(args), "dims": dims, "n_trains": n_trains, "datasets": {}}
     out_path = os.path.join(OUT_DIR, args.out)
+    prev = None
+    if os.path.exists(out_path):
+        try:
+            with open(out_path, encoding="utf-8") as f:
+                prev = json.load(f)
+            if prev.get("dims") != dims or prev.get("n_trains") != n_trains:
+                prev = None
+        except Exception:
+            prev = None
+    results = {"config": vars(args), "dims": dims, "n_trains": n_trains, "datasets": {}}
     t0 = time.time()
 
     for ds in datasets:
         seeds = [int(s) for s in args.seeds.split(",")]
         X, y, task = load_dataset(ds, max_samples=n_max + args.n_test + 100, seed=seeds[0])
-        ds_rec = {"task": task, "metric": "accuracy" if task == "class" else "r2", "seeds": {}}
+        ds_rec = (prev or {}).get("datasets", {}).get(ds)
+        if ds_rec is None:
+            ds_rec = {"task": task, "metric": "accuracy" if task == "class" else "r2", "seeds": {}}
+        results["datasets"][ds] = ds_rec
         for seed in seeds:
             # 用最大 n_train 一次性划出固定测试集 + 大训练池
             Xtr_big, Xte, ytr_big, yte, perm = build_split(X, y, task, n_max, args.n_test, seed)
-            recs = []
+            recs = ds_rec["seeds"].get(str(seed), [])
+            ds_rec["seeds"][str(seed)] = recs
+            done_keys = {(r.get("d"), r.get("n_train")) for r in recs if not r.get("err")}
             for d_raw in dims:
                 d = min(d_raw, X.shape[1])
                 xtr_big = Xtr_big[:, perm[:d]]
                 xte = Xte[:, perm[:d]]
-                for n in n_trains:
+                n_grid = [n for n in n_trains
+                          if not (d >= LARGE_D_THRESHOLD and n not in N_TRAINS_LARGE_D)]
+                for n in n_grid:
                     if n > len(ytr_big):
+                        continue
+                    if (d, n) in done_keys:
+                        print(f"[{ds} seed={seed}] d={d} n_train={n} 已完成，跳过", flush=True)
                         continue
                     xtr, ytr = subsample_train(xtr_big, ytr_big, task, n, seed)
                     t1 = time.time()
                     rec = {"seed": seed, "d": d, "n_train": int(len(ytr)),
                            "n_test": int(len(yte))}
+                    if str(args.device).startswith("cuda"):
+                        torch.cuda.reset_peak_memory_stats()
                     try:
                         m = make_tabpfn(task, d, n_estimators=1, device=args.device)
                         m.fit(xtr, ytr)
@@ -126,18 +154,21 @@ def main():
                         rec.update({"C": a["C"], "H_norm": a["H_norm"], "eff_ratio": a["eff_ratio"],
                                     "top1_mass": a["top1_mass"]})
                         rec["baselines"] = eval_baselines(task, xtr, xte, ytr, yte)
+                        if str(args.device).startswith("cuda"):
+                            rec["peak_gb"] = round(torch.cuda.max_memory_allocated() / 1024 ** 3, 2)
                         del m
                         torch.cuda.empty_cache()
                     except Exception as e:
                         rec["err"] = f"{type(e).__name__}: {str(e)[:200]}"
                     rec["time"] = round(time.time() - t1, 1)
                     recs.append(rec)
+                    results["elapsed_sec"] = round(time.time() - t0, 1)
+                    with open(out_path, "w", encoding="utf-8") as f:
+                        json.dump(results, f, ensure_ascii=False, indent=2)
                     print(f"[{ds} seed={seed}] d={d:5d} n_train={len(ytr):4d} | "
                           f"TabPFN={rec.get('TabPFN')} | top1={rec.get('top1_mass')} "
                           f"H={rec.get('H_norm')} | base={rec.get('baselines')} | {rec['time']}s",
                           flush=True)
-            ds_rec["seeds"][str(seed)] = recs
-        results["datasets"][ds] = ds_rec
         results["elapsed_sec"] = round(time.time() - t0, 1)
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(results, f, ensure_ascii=False, indent=2)
